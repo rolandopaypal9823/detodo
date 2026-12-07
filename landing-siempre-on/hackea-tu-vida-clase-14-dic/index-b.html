@@ -1,0 +1,614 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Clase en vivo · Hackea tu Vida · Nico Fernández Miranda y Pierina Monte Riso</title>
+<meta name="description" content="Clase en vivo y gratis, lunes 14 de diciembre a las 19 h (Argentina). Nico y Pieri presentan Hackea tu Vida: por qué vivís a mil y con qué ejercicio del libro arrancar.">
+<meta name="theme-color" content="#08255B">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_AR">
+<meta property="og:title" content="Por qué vivís a mil · Clase en vivo de Hackea tu Vida">
+<meta property="og:description" content="Nico Fernández Miranda y Pierina Monte Riso presentan su nuevo libro. Lunes 14 de diciembre, 19 h (Argentina). Gratis.">
+<!-- ⚠️ og:image: ideal un JPG de 1200x630 con la tapa y los autores. Mientras tanto va la foto de los dos. -->
+<meta property="og:image" content="https://hackeatuvida.netlify.app/assets/nico-pieri.webp">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,600;0,700;0,800;0,900;1,800&family=Bebas+Neue&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- ═══════════ DESDE ACÁ EMPIEZA LO QUE VA EN EL CUSTOM CODE DE GHL ═══════════ -->
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,600;0,700;0,800;0,900;1,800&family=Bebas+Neue&display=swap" rel="stylesheet">
+
+<!-- ════════════════════════════════════════════════════════════════
+     META PIXEL · cuenta NFM (1203017011123382)
+     Sólo PageView. El registro lo manda GHL por la API de Conversiones
+     (CompleteRegistration). Este formulario NO tiene que mandar Lead.
+     ════════════════════════════════════════════════════════════════ -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '1203017011123382');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1203017011123382&ev=PageView&noscript=1"/></noscript>
+
+<style>
+/* ════════════════════════════════════════════════════════════════
+   HACKEA TU VIDA · CLASE DE PRESENTACIÓN · VERSIÓN B
+   Estructura de la landing del webinar, con la marca del libro:
+   azul y crema de la tapa, el verde como acción (texto azul encima),
+   Montserrat para todo y Bebas Neue para cifras y tapa.
+   ════════════════════════════════════════════════════════════════ */
+:root{
+  --htv-navy:#08255B; --htv-navy-deep:#051C47; --htv-navy-2:#123473;
+  --htv-green:#81C2AE; --htv-green-hover:#74B7A2; --htv-green-active:#68AB96; --htv-green-soft:#C9E5DA; --htv-green-ink:#4E9C85;
+  --htv-cream:#F6F6F2; --htv-white:#FFFFFF; --htv-tint:#D9EDE5;
+  --htv-ink:#08255B; --htv-ink-mute:#3D4F72; --htv-ink-meta:#55678A;
+  --htv-inv:#F6F6F2; --htv-inv-mute:#C3CEE0; --htv-inv-meta:#9AABC8;
+  --htv-line:#D9DEE6; --htv-hair:rgba(246,246,242,0.12);
+  --htv-shadow:219 84% 19%;
+  --htv-sh-sm:1px 2px 4px -1px hsl(var(--htv-shadow) / .14);
+  --htv-sh-md:1px 2px 4px -2px hsl(var(--htv-shadow) / .12), 3px 6px 12px -4px hsl(var(--htv-shadow) / .16);
+  --htv-sh-lg:2px 4px 8px -4px hsl(var(--htv-shadow) / .12), 6px 12px 24px -8px hsl(var(--htv-shadow) / .16), 12px 24px 48px -16px hsl(var(--htv-shadow) / .24);
+  --htv-font:'Montserrat','Helvetica Neue',Arial,sans-serif; --htv-num:'Bebas Neue',Impact,sans-serif;
+  --htv-r:12px; --htv-r-lg:20px; --htv-ease:cubic-bezier(0.23,1,0.32,1);
+}
+html,body{ margin:0; padding:0; background:var(--htv-cream); }
+.htv, .htv *, .htv *::before, .htv *::after{ box-sizing:border-box; }
+.htv{ font-family:var(--htv-font); font-size:16px; line-height:1.6; color:var(--htv-ink); -webkit-font-smoothing:antialiased; overflow-x:hidden; }
+.htv img{ display:block; max-width:100%; height:auto; }
+.htv a{ color:inherit; text-decoration:none; }
+.htv p, .htv h1, .htv h2, .htv h3, .htv ul, .htv ol, .htv figure, .htv blockquote{ margin:0; padding:0; }
+.htv ul, .htv ol{ list-style:none; }
+.htv h1, .htv h2, .htv h3{ text-wrap:balance; }
+.htv p{ text-wrap:pretty; }
+.htv :focus-visible{ outline:2px solid var(--htv-green); outline-offset:2px; }
+.htv-wrap{ max-width:1120px; margin:0 auto; padding:0 20px; }
+.htv-label{ font-size:0.8125rem; font-weight:700; letter-spacing:.1em; text-transform:uppercase; line-height:1.5; }
+
+/* botón: el verde de la tapa con texto azul */
+.htv-btn{ display:inline-flex; align-items:center; justify-content:center; gap:10px; min-height:56px; padding:16px 32px; border:0; border-radius:var(--htv-r);
+  background:var(--htv-green); color:var(--htv-navy); font-family:var(--htv-font); font-size:1rem; font-weight:800; letter-spacing:.02em; line-height:1.3; text-align:center; cursor:pointer;
+  box-shadow:var(--htv-sh-md); transition:transform 160ms var(--htv-ease), background-color 120ms var(--htv-ease); }
+.htv-btn svg{ width:18px; height:18px; flex:none; }
+.htv-btn:active{ transform:scale(.97); background:var(--htv-green-active); }
+@media (hover:hover) and (pointer:fine){ .htv-btn:hover{ background:var(--htv-green-hover); } }
+
+.htv-reveal{ opacity:0; transform:translateY(24px); transition:opacity .7s var(--htv-ease), transform .7s var(--htv-ease); }
+.htv-reveal.htv-vis{ opacity:1; transform:none; }
+
+/* ═══ BARRA DE ARRIBA · cuenta regresiva ═══ */
+.htv-nav{ position:fixed; top:0; left:0; right:0; z-index:9999; padding:10px 0; background:rgba(8,37,91,0.94); backdrop-filter:blur(10px); -webkit-backdrop-filter:blur(10px); box-shadow:0 6px 24px rgba(5,28,71,0.25); }
+.htv-nav__in{ display:flex; align-items:center; justify-content:center; gap:16px; color:var(--htv-inv); }
+.htv-nav__lbl{ font-size:0.78rem; font-weight:700; letter-spacing:.12em; text-transform:uppercase; color:var(--htv-inv-mute); white-space:nowrap; }
+.htv-cd{ display:flex; gap:8px; }
+.htv-cd span{ display:flex; flex-direction:column; align-items:center; min-width:58px; padding:6px 6px 4px; border-radius:10px; background:rgba(246,246,242,0.08); border:1px solid var(--htv-hair); }
+.htv-cd b{ font-family:var(--htv-num); font-size:1.9rem; font-weight:400; line-height:.95; color:var(--htv-green); font-variant-numeric:tabular-nums; }
+.htv-cd i{ font-style:normal; font-size:0.62rem; font-weight:700; letter-spacing:.1em; text-transform:uppercase; color:var(--htv-inv-meta); }
+
+/* ═══ HERO · tarjeta azul, los autores arriba, todo centrado ═══ */
+.htv-hero{ padding:104px 16px 40px; }
+.htv-hero__card{ position:relative; overflow:hidden; max-width:1120px; margin:0 auto; border-radius:28px; text-align:center; color:var(--htv-inv);
+  background:radial-gradient(700px 380px at 50% 0%, rgba(129,194,174,0.30), transparent 70%), linear-gradient(180deg, var(--htv-navy-2) 0%, var(--htv-navy) 46%, var(--htv-navy-deep) 100%);
+  box-shadow:var(--htv-sh-lg); padding:28px 24px 48px; }
+.htv-hero__logo{ height:46px; width:auto; margin:0 auto; filter:brightness(0) invert(1); opacity:.92; }
+.htv-hero__logo-txt{ font-weight:800; font-size:0.95rem; letter-spacing:.08em; text-transform:uppercase; color:var(--htv-inv-mute); }
+.htv-duo{ position:relative; width:min(520px,86vw); margin:20px auto 0; }
+.htv-duo img{ width:100%; }
+.htv-duo::after{ content:""; position:absolute; left:0; right:0; bottom:0; height:30%; background:linear-gradient(180deg, transparent, var(--htv-navy) 92%); pointer-events:none; }
+.htv-name{ position:absolute; z-index:2; font-size:0.78rem; font-weight:800; letter-spacing:.04em; line-height:1.2; text-transform:uppercase; padding:8px 12px; border-radius:8px; white-space:nowrap; box-shadow:var(--htv-sh-md); }
+.htv-name--nico{ left:0; bottom:22%; transform:rotate(-4deg); background:var(--htv-cream); color:var(--htv-navy); }
+.htv-name--pieri{ right:0; bottom:12%; transform:rotate(4deg); background:var(--htv-green); color:var(--htv-navy); }
+.htv-hero__in{ position:relative; z-index:2; max-width:820px; margin:-8px auto 0; display:flex; flex-direction:column; align-items:center; }
+.htv-tag{ display:inline-flex; align-items:center; gap:8px; padding:8px 16px; border-radius:999px; background:rgba(246,246,242,0.08); border:1px solid var(--htv-hair);
+  font-size:0.75rem; font-weight:700; letter-spacing:.12em; text-transform:uppercase; color:var(--htv-inv); line-height:1.4; }
+.htv-dot{ width:7px; height:7px; border-radius:50%; background:var(--htv-green); flex:none; display:inline-block; }
+.htv-h1{ margin-top:18px !important; font-size:clamp(2rem,1.4rem + 2.8vw,3.4rem); font-weight:900; line-height:1.06; letter-spacing:-.02em; color:var(--htv-white); }
+.htv-h1 em{ font-style:normal; color:var(--htv-green); }
+.htv-event{ margin-top:18px !important; font-size:clamp(1.1rem,1rem + .6vw,1.4rem); font-weight:800; line-height:1.25; }
+.htv-event::before{ content:""; display:block; width:44px; height:3px; border-radius:2px; background:var(--htv-green); margin:0 auto 12px; }
+.htv-with{ margin-top:6px !important; font-weight:700; color:var(--htv-green); }
+.htv-pill{ display:inline-block; margin-top:18px !important; padding:10px 18px; border-radius:999px; background:rgba(246,246,242,0.08); border:1px solid var(--htv-hair); font-weight:700; font-size:0.95rem; line-height:1.35; }
+.htv-local{ display:block; margin-top:2px; font-size:0.84rem; font-weight:600; color:var(--htv-inv-mute); }
+.htv-local[hidden]{ display:none !important; }
+.htv-hero .htv-btn{ margin-top:24px; }
+.htv-hero__note{ margin-top:12px !important; font-size:0.85rem; color:var(--htv-inv-meta); }
+
+/* ═══ PRENSA · cinta de logos ═══ */
+.htv-proof{ background:var(--htv-white); padding:40px 0 36px; border-top:1px solid var(--htv-line); border-bottom:1px solid var(--htv-line); }
+.htv-proof__lbl{ display:block; text-align:center; color:var(--htv-ink-meta); padding:0 20px 26px; font-size:0.72rem; }
+.htv-marquee{ overflow:hidden; -webkit-mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent); mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent); }
+.htv-marquee__track{ display:flex; width:max-content; animation:htv-marquee 32s linear infinite; }
+.htv-marquee:hover .htv-marquee__track{ animation-play-state:paused; }
+.htv-marquee__set{ display:flex; align-items:center; gap:64px; padding-right:64px; flex:none; }
+.htv-proof__logo{ max-height:34px !important; width:auto !important; max-width:170px !important; object-fit:contain; flex:none; }
+@keyframes htv-marquee{ from{ transform:translateX(0); } to{ transform:translateX(-50%); } }
+
+/* ═══ SECCIONES ═══ */
+.htv-sec{ padding:88px 0; }
+.htv-sec--white{ background:var(--htv-white); }
+.htv-head{ text-align:center; max-width:760px; margin:0 auto 40px; }
+.htv-head .htv-label{ color:var(--htv-green-ink); }
+.htv-h2{ margin-top:8px !important; font-size:clamp(1.6rem,1.2rem + 1.6vw,2.3rem); font-weight:800; line-height:1.18; letter-spacing:-.01em; }
+.htv-h2 em{ font-style:normal; box-shadow:inset 0 -.32em 0 var(--htv-green-soft); }
+
+/* para quién es */
+.htv-fit{ display:grid; grid-template-columns:1fr 1fr; gap:20px; max-width:940px; margin:0 auto; }
+.htv-fit__col{ background:var(--htv-white); border-radius:var(--htv-r-lg); padding:28px 28px 20px; box-shadow:var(--htv-sh-sm); }
+.htv-fit__col--si{ border-top:4px solid var(--htv-green); }
+.htv-fit__col--no{ border-top:4px solid var(--htv-line); }
+.htv-fit__col h3{ font-size:1.15rem; font-weight:800; margin-bottom:10px !important; }
+.htv-fit__col li{ position:relative; padding:10px 0 10px 30px; border-bottom:1px dashed var(--htv-line); color:var(--htv-ink-mute); line-height:1.5; }
+.htv-fit__col li:last-child{ border-bottom:0; }
+.htv-fit__col li::before{ position:absolute; left:0; top:10px; font-weight:800; }
+.htv-fit__col--si li::before{ content:"✓"; color:var(--htv-green-ink); }
+.htv-fit__col--no li::before{ content:"✕"; color:var(--htv-ink-meta); }
+
+/* quiénes dan la clase */
+.htv-authors{ display:grid; grid-template-columns:1fr 1fr; gap:20px; max-width:940px; margin:0 auto; }
+.htv-author{ display:flex; gap:20px; align-items:flex-start; background:var(--htv-cream); border-radius:var(--htv-r-lg); padding:28px; text-align:left; }
+.htv-avatar{ position:relative; flex:none; display:grid; place-items:center; width:96px; height:96px; border-radius:50%; overflow:hidden; background:var(--htv-tint); box-shadow:0 0 0 3px var(--htv-navy); font-weight:800; }
+.htv-avatar--pieri{ box-shadow:0 0 0 3px var(--htv-green); }
+.htv-avatar img{ position:absolute; inset:0; width:100% !important; height:100% !important; object-fit:cover; }
+.htv-author h3{ font-size:1.15rem; font-weight:800; line-height:1.3; }
+.htv-author p{ margin-top:6px !important; color:var(--htv-ink-mute); line-height:1.55; }
+.htv-ig{ display:inline-flex; align-items:center; gap:6px; margin-top:12px; min-height:44px; font-size:0.85rem; font-weight:700; color:var(--htv-green-ink); }
+
+/* la escalera: qué vas a ver */
+.htv-lad{ position:relative; max-width:780px; margin:0 auto; padding:0 44px; }
+.htv-lad::before, .htv-lad::after{ content:""; position:absolute; top:0; bottom:0; width:12px; border-radius:6px; background:linear-gradient(180deg,var(--htv-navy-2),var(--htv-navy)); }
+.htv-lad::before{ left:0; } .htv-lad::after{ right:0; }
+.htv-rung{ position:relative; padding:18px 0; }
+.htv-rung::before{ content:""; position:absolute; left:-44px; right:-44px; top:50%; height:10px; margin-top:-5px; border-radius:5px; background:var(--htv-green); }
+.htv-rung__card{ position:relative; z-index:2; display:flex; gap:18px; align-items:flex-start; background:var(--htv-white); border-radius:var(--htv-r-lg); padding:24px 26px; box-shadow:var(--htv-sh-md); text-align:left; }
+.htv-rung__n{ flex:none; font-family:var(--htv-num); font-size:2.6rem; line-height:.9; color:var(--htv-green-ink); }
+.htv-rung__card h3{ font-size:clamp(1.15rem,1rem + .6vw,1.4rem); font-weight:800; line-height:1.2; }
+.htv-rung__card ul{ margin-top:10px !important; display:grid; gap:6px; }
+.htv-rung__card li{ position:relative; padding-left:20px; color:var(--htv-ink-mute); line-height:1.5; }
+.htv-rung__card li::before{ content:""; position:absolute; left:2px; top:.55em; width:8px; height:8px; border-radius:50%; background:var(--htv-green); }
+.htv-rung__card li b{ color:var(--htv-ink); }
+.htv-cta-row{ display:flex; justify-content:center; margin-top:36px; }
+
+/* el libro */
+.htv-book-sec{ background:var(--htv-navy); color:var(--htv-inv); }
+.htv-book-sec .htv-head .htv-label{ color:var(--htv-green); }
+.htv-book-grid{ display:grid; grid-template-columns:.8fr 1.2fr; gap:48px; align-items:center; max-width:980px; margin:0 auto; }
+.htv-visual{ position:relative; height:340px; border-radius:var(--htv-r-lg); background:var(--htv-tint); display:flex; align-items:center; justify-content:center; overflow:hidden; }
+.htv-visual .htv-tagdate{ position:absolute; top:16px; right:16px; z-index:2; padding:8px 12px; border-radius:8px; background:var(--htv-navy); color:var(--htv-inv); font-size:0.8rem; font-weight:800; letter-spacing:.04em; line-height:1.3; text-align:center; text-transform:uppercase; transform:rotate(5deg); box-shadow:var(--htv-sh-md); }
+.htv-book{ position:relative; width:170px; height:244px; transform:perspective(700px) rotateY(-16deg); transform-style:preserve-3d; filter:drop-shadow(8px 16px 16px hsl(var(--htv-shadow) / .3)); }
+.htv-bcover{ position:absolute; inset:0; overflow:hidden; padding:14px 12px; border-radius:2px 6px 6px 2px; background:var(--htv-cream); text-align:left; }
+.htv-bcover::before{ content:""; position:absolute; left:0; top:0; bottom:0; width:6px; z-index:2; background:hsl(var(--htv-shadow) / .14); }
+.htv-bcover .t{ display:block; font-family:var(--htv-num); font-size:52px; line-height:.86; color:var(--htv-navy); }
+.htv-bcover .t.v{ color:var(--htv-green); }
+.htv-bcover .subt{ max-width:64px; margin-top:8px; font-family:var(--htv-num); font-size:9px; line-height:1.1; letter-spacing:.03em; color:var(--htv-navy); }
+.htv-bcover .ppl{ position:absolute; right:0; bottom:0; width:60%; }
+.htv-book .pages{ position:absolute; right:-6px; top:4px; bottom:4px; width:8px; background:#E9ECF0; transform:rotateY(60deg); transform-origin:left; }
+.htv-quote{ font-size:clamp(1.25rem,1.05rem + .8vw,1.6rem); font-style:italic; font-weight:800; line-height:1.35; color:var(--htv-white); }
+.htv-quote-sub{ margin-top:14px !important; color:var(--htv-inv-mute); font-size:1.05rem; }
+.htv-quote-sub b{ color:var(--htv-inv); }
+.htv-facts{ display:grid; grid-template-columns:repeat(3,1fr); margin-top:28px; border-top:2px solid var(--htv-green); }
+.htv-fact{ padding:18px 16px 0 0; }
+.htv-fact + .htv-fact{ padding-left:16px; border-left:1px solid var(--htv-hair); }
+.htv-fact .n{ display:block; font-family:var(--htv-num); font-size:3.2rem; line-height:.9; color:var(--htv-green); }
+.htv-fact b{ display:block; margin-top:6px; font-size:0.8rem; font-weight:800; letter-spacing:.08em; text-transform:uppercase; }
+.htv-fact p{ margin-top:6px !important; font-size:0.875rem; line-height:1.5; color:var(--htv-inv-mute); }
+.htv-insight{ max-width:820px; margin:48px auto 0; text-align:center; background:rgba(129,194,174,0.10); border-top:3px solid var(--htv-green); border-radius:var(--htv-r); padding:22px 26px; }
+.htv-insight p{ color:var(--htv-inv-mute); line-height:1.7; }
+.htv-insight strong{ color:var(--htv-green); }
+
+/* cierre */
+.htv-final{ padding:96px 0; text-align:center; background:var(--htv-cream); }
+.htv-final .htv-h2{ max-width:20em; margin:0 auto !important; }
+.htv-final__sub{ max-width:34em; margin:16px auto 0 !important; color:var(--htv-ink-mute); font-size:1.05rem; }
+.htv-final .htv-btn{ margin-top:28px; }
+.htv-final__date{ margin-top:18px !important; font-weight:700; color:var(--htv-ink-mute); }
+.htv-final__date .htv-dot{ margin-right:8px; vertical-align:middle; }
+
+footer.htv-foot{ padding:40px 20px 96px; text-align:center; background:var(--htv-cream); border-top:1px solid var(--htv-line); }
+.htv-foot__logo{ height:40px; width:auto; margin:0 auto; }
+.htv-foot p{ margin-top:12px !important; font-size:0.875rem; font-weight:700; color:var(--htv-ink-mute); }
+.htv-foot .htv-label{ margin-top:6px !important; color:var(--htv-ink-meta); }
+
+/* botón fijo abajo en celular */
+.htv-sticky{ position:fixed; left:0; right:0; bottom:0; z-index:9998; padding:10px 16px calc(10px + env(safe-area-inset-bottom)); background:rgba(246,246,242,0.96); box-shadow:0 -6px 20px rgba(5,28,71,0.12);
+  transform:translateY(110%); transition:transform .3s var(--htv-ease); display:none; }
+.htv-sticky.htv-on{ transform:none; }
+.htv-sticky .htv-btn{ width:100%; }
+
+/* ═══ POPUP DE REGISTRO ═══ */
+.htv-modal{ position:fixed; inset:0; z-index:99999; display:flex; align-items:center; justify-content:center; padding:20px; font-family:var(--htv-font); }
+.htv-modal[hidden]{ display:none !important; }
+.htv-modal__bg{ position:absolute; inset:0; background:rgba(5,28,71,0.84); backdrop-filter:blur(6px); -webkit-backdrop-filter:blur(6px); }
+.htv-modal__panel{ position:relative; z-index:1; width:100%; max-width:560px; max-height:calc(100dvh - 40px); overflow-y:auto; -webkit-overflow-scrolling:touch; overscroll-behavior:contain;
+  background:var(--htv-navy); color:var(--htv-inv); border-radius:24px; padding:0 22px 22px; box-shadow:0 40px 100px rgba(0,0,0,.45); text-align:center; animation:htv-in .3s var(--htv-ease) both; }
+.htv-modal__top{ position:sticky; top:0; z-index:3; display:flex; justify-content:flex-end; margin:0 -22px; padding:10px 12px 4px; background:linear-gradient(to bottom, var(--htv-navy) 72%, rgba(8,37,91,0)); }
+.htv-modal__close{ width:40px; height:40px; border-radius:50%; border:1px solid var(--htv-hair); background:rgba(246,246,242,0.08); color:var(--htv-inv); cursor:pointer; display:flex; align-items:center; justify-content:center; padding:0; }
+.htv-modal__close svg{ width:18px; height:18px; }
+.htv-steps{ color:var(--htv-inv-meta); font-size:0.75rem; }
+.htv-steps b{ color:var(--htv-green); margin-right:4px; }
+.htv-modal h2{ margin-top:10px !important; font-size:clamp(1.3rem,1.1rem + .8vw,1.6rem); font-weight:800; line-height:1.2; }
+.htv-modal h2 span{ color:var(--htv-green); }
+.htv-modal__intro{ margin-top:10px !important; color:var(--htv-inv-mute); font-size:0.95rem; }
+.htv-modal__intro b{ color:var(--htv-inv); }
+.htv-form{ margin-top:18px; border-radius:12px; overflow:hidden; background:#fff; min-height:560px; }
+.htv-form iframe{ display:block; width:100%; min-height:560px; border:0; }
+.htv-modal__note{ margin-top:12px !important; color:var(--htv-inv-meta); font-size:0.72rem; }
+html.htv-modal-open, html.htv-modal-open body{ overflow:hidden !important; }
+@keyframes htv-in{ from{ opacity:0; transform:translateY(18px) scale(.98); } to{ opacity:1; transform:none; } }
+
+/* ═══ CELULAR ═══ */
+@media (max-width:759px){
+  .htv-nav{ padding:8px 0; }
+  .htv-nav__in{ gap:10px; }
+  .htv-nav__lbl{ font-size:0.62rem; letter-spacing:.08em; white-space:normal; max-width:72px; line-height:1.25; }
+  .htv-cd{ gap:5px; }
+  .htv-cd span{ min-width:46px; padding:5px 4px 3px; }
+  .htv-cd b{ font-size:1.5rem; }
+  .htv-cd i{ font-size:0.55rem; }
+  .htv-hero{ padding:84px 10px 28px; }
+  .htv-hero__card{ border-radius:22px; padding:22px 16px 36px; }
+  .htv-hero__logo{ height:36px; }
+  .htv-name{ font-size:0.68rem; padding:6px 8px; }
+  .htv-tag{ font-size:0.68rem; letter-spacing:.08em; }
+  .htv-hero .htv-btn{ width:100%; }
+  .htv-sec{ padding:64px 0; }
+  .htv-fit, .htv-authors{ grid-template-columns:1fr; }
+  .htv-author{ padding:22px; }
+  .htv-avatar{ width:72px; height:72px; }
+  .htv-lad{ padding:0 22px; }
+  .htv-lad::before, .htv-lad::after{ width:8px; }
+  .htv-rung::before{ left:-22px; right:-22px; height:8px; margin-top:-4px; }
+  .htv-rung__card{ padding:18px; gap:12px; }
+  .htv-rung__n{ font-size:2.1rem; }
+  .htv-book-grid{ grid-template-columns:1fr; gap:28px; }
+  .htv-visual{ height:270px; }
+  .htv-book{ transform:perspective(700px) rotateY(-16deg) scale(.86); }
+  .htv-facts{ grid-template-columns:1fr; }
+  .htv-fact, .htv-fact + .htv-fact{ display:grid; grid-template-columns:64px 1fr; column-gap:12px; padding:14px 0; border-left:0; }
+  .htv-fact + .htv-fact{ border-top:1px solid var(--htv-hair); }
+  .htv-fact .n{ grid-row:span 2; font-size:2.8rem; }
+  .htv-final{ padding:72px 0; }
+  .htv-final .htv-btn{ width:100%; }
+  .htv-sticky{ display:block; }
+  .htv-modal{ padding:0; align-items:flex-end; }
+  .htv-modal__panel{ height:100dvh; max-height:100dvh; border-radius:0; padding:0 12px 14px; }
+  .htv-modal__top{ margin:0 -12px; }
+  .htv-form, .htv-form iframe{ min-height:620px; }
+}
+@media (prefers-reduced-motion:reduce){
+  .htv-reveal{ opacity:1; transform:none; transition:none; }
+  .htv-marquee{ -webkit-mask-image:none; mask-image:none; }
+  .htv-marquee__track{ animation:none; width:auto; justify-content:center; }
+  .htv-marquee__set{ flex-wrap:wrap; justify-content:center; padding-right:0; gap:24px 40px; }
+  .htv-marquee__set[aria-hidden="true"]{ display:none; }
+  .htv-modal__panel{ animation:none; }
+  .htv-btn:active{ transform:none; }
+}
+</style>
+
+<div class="htv">
+
+<!-- ═══ BARRA DE ARRIBA ═══ -->
+<nav class="htv-nav" aria-label="Cuenta regresiva para la clase">
+  <div class="htv-wrap htv-nav__in">
+    <span class="htv-nav__lbl">La clase empieza en</span>
+    <div class="htv-cd" role="timer">
+      <span><b data-cd="d">--</b><i>días</i></span>
+      <span><b data-cd="h">--</b><i>hs</i></span>
+      <span><b data-cd="m">--</b><i>min</i></span>
+      <span><b data-cd="s">--</b><i>seg</i></span>
+    </div>
+  </div>
+</nav>
+
+<!-- ═══ HERO ═══ -->
+<header class="htv-hero" id="htv-hero">
+  <div class="htv-hero__card">
+    <img class="htv-hero__logo" src="https://files.leadconnectorhq.com/file/6a3f0c995aefbd076baafaff/nuevo-logo-nfmazulnavy.png" width="407" height="151" alt="Nico Fernández Miranda"
+      onerror="this.outerHTML='&lt;p class=&quot;htv-hero__logo-txt&quot;&gt;Nico Fernández Miranda&lt;/p&gt;'">
+    <figure class="htv-duo">
+      <img src="https://hackeatuvida.netlify.app/assets/nico-pieri.webp" width="1147" height="920" fetchpriority="high" alt="Nico Fernández Miranda y Pierina Monte Riso">
+      <span class="htv-name htv-name--nico">Nico Fernández Miranda</span>
+      <span class="htv-name htv-name--pieri">Pierina Monte Riso</span>
+    </figure>
+    <div class="htv-hero__in">
+      <span class="htv-tag"><span class="htv-dot"></span>Clase en vivo y gratis · presentación del nuevo libro</span>
+      <h1 class="htv-h1">Por qué vivís a mil y tu mente sigue andando <em>a las 3 de la mañana.</em></h1>
+      <p class="htv-event">Hackea tu Vida: la clase</p>
+      <p class="htv-with">con Nico Fernández Miranda y Pierina Monte Riso</p>
+      <p class="htv-pill"><span data-fecha="pill">Lun 14 dic · 19:00 h (Argentina) · En vivo</span><span class="htv-local" data-local hidden></span></p>
+      <button type="button" class="htv-btn" data-abrir-registro>QUIERO MI LUGAR <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg></button>
+      <p class="htv-hero__note">Dejás tus datos, entrás al grupo de WhatsApp y ahí te llega el link.</p>
+    </div>
+  </div>
+</header>
+
+<!-- ═══ PRENSA ═══ -->
+<section class="htv-proof" aria-label="El trabajo de Nico fue destacado en">
+  <span class="htv-proof__lbl htv-label">El trabajo de Nico fue destacado en</span>
+  <div class="htv-marquee">
+    <div class="htv-marquee__track">
+      <div class="htv-marquee__set">
+        <img src="https://nicolasfernandezmiranda.com/wp-content/uploads/2025/04/CNN.png" alt="CNN" class="htv-proof__logo" loading="lazy">
+        <img src="https://nicolasfernandezmiranda.com/wp-content/uploads/2024/07/Frame-110.svg" alt="Infobae" class="htv-proof__logo" loading="lazy">
+        <img src="https://nicolasfernandezmiranda.com/wp-content/uploads/2024/07/Frame-104.svg" alt="Endeavor" class="htv-proof__logo" loading="lazy">
+        <img src="https://nicolasfernandezmiranda.com/wp-content/uploads/2024/07/Frame-105.svg" alt="TED" class="htv-proof__logo" loading="lazy">
+        <img src="https://nicolasfernandezmiranda.com/wp-content/uploads/2026/02/Yale-Bulldogs-logo.png" alt="Yale" class="htv-proof__logo" loading="lazy">
+        <img src="https://nicolasfernandezmiranda.com/wp-content/uploads/2026/02/5-1.png" alt="YPF" class="htv-proof__logo" loading="lazy">
+        <img src="https://nicolasfernandezmiranda.com/wp-content/uploads/2026/02/6-1.png" alt="Samsung" class="htv-proof__logo" loading="lazy">
+        <img src="https://nicolasfernandezmiranda.com/wp-content/uploads/2026/02/accountlogo.jpg" alt="Ternium" class="htv-proof__logo" loading="lazy">
+      </div>
+      <div class="htv-marquee__set" aria-hidden="true">
+        <img src="https://nicolasfernandezmiranda.com/wp-content/uploads/2025/04/CNN.png" alt="" class="htv-proof__logo" loading="lazy">
+        <img src="https://nicolasfernandezmiranda.com/wp-content/uploads/2024/07/Frame-110.svg" alt="" class="htv-proof__logo" loading="lazy">
+        <img src="https://nicolasfernandezmiranda.com/wp-content/uploads/2024/07/Frame-104.svg" alt="" class="htv-proof__logo" loading="lazy">
+        <img src="https://nicolasfernandezmiranda.com/wp-content/uploads/2024/07/Frame-105.svg" alt="" class="htv-proof__logo" loading="lazy">
+        <img src="https://nicolasfernandezmiranda.com/wp-content/uploads/2026/02/Yale-Bulldogs-logo.png" alt="" class="htv-proof__logo" loading="lazy">
+        <img src="https://nicolasfernandezmiranda.com/wp-content/uploads/2026/02/5-1.png" alt="" class="htv-proof__logo" loading="lazy">
+        <img src="https://nicolasfernandezmiranda.com/wp-content/uploads/2026/02/6-1.png" alt="" class="htv-proof__logo" loading="lazy">
+        <img src="https://nicolasfernandezmiranda.com/wp-content/uploads/2026/02/accountlogo.jpg" alt="" class="htv-proof__logo" loading="lazy">
+      </div>
+    </div>
+  </div>
+</section>
+
+<main>
+  <!-- ═══ PARA QUIÉN ES ═══ -->
+  <section class="htv-sec">
+    <div class="htv-wrap">
+      <div class="htv-head htv-reveal">
+        <p class="htv-label">Antes de registrarte</p>
+        <h2 class="htv-h2">¿Para quién es esta clase?</h2>
+      </div>
+      <div class="htv-fit htv-reveal">
+        <div class="htv-fit__col htv-fit__col--si">
+          <h3>Es para vos si…</h3>
+          <ul>
+            <li>Terminás el día cansado y con lo importante todavía pendiente.</li>
+            <li>Probaste agendas, listas y apps, y lo que empezás se cae a las pocas semanas.</li>
+            <li>Querés herramientas para hacer con lapicera, más que otra charla de motivación.</li>
+          </ul>
+        </div>
+        <div class="htv-fit__col htv-fit__col--no">
+          <h3>No es para vos si…</h3>
+          <ul>
+            <li>Buscás una fórmula mágica que funcione sin hacer nada.</li>
+            <li>No podés darle 15 minutos por día a probar algo nuevo.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ QUIÉNES DAN LA CLASE ═══ -->
+  <section class="htv-sec htv-sec--white">
+    <div class="htv-wrap">
+      <div class="htv-head htv-reveal">
+        <p class="htv-label">Los autores</p>
+        <h2 class="htv-h2">Quiénes dan la clase</h2>
+      </div>
+      <div class="htv-authors htv-reveal">
+        <article class="htv-author">
+          <span class="htv-avatar" aria-hidden="true">NF<img src="https://hackeatuvida.netlify.app/assets/nico.webp" width="256" height="256" loading="lazy" alt="" onerror="this.remove()"></span>
+          <div>
+            <h3>Nico Fernández Miranda</h3>
+            <p>Magíster en Neurociencias, autor de <i>Hackea tu Cerebro</i>, speaker TEDx y profesor en la UNJu.</p>
+          </div>
+        </article>
+        <article class="htv-author">
+          <span class="htv-avatar htv-avatar--pieri" aria-hidden="true">PM<img src="https://hackeatuvida.netlify.app/assets/pieri.webp" width="256" height="256" loading="lazy" alt="" onerror="this.remove()"></span>
+          <div>
+            <h3>Pierina Monte Riso</h3>
+            <p>Docente con experiencia en gestión del tiempo y técnicas de estudio, autora de <i>El misterio del Hijo</i> y profesora en la Pontificia Universidad Gregoriana de Roma.</p>
+            <a class="htv-ig" href="https://www.instagram.com/pierinamonte/" target="_blank" rel="noopener">Conocé a Pieri en Instagram <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ LA ESCALERA · qué vas a ver en la clase ═══ -->
+  <section class="htv-sec">
+    <div class="htv-wrap">
+      <div class="htv-head htv-reveal">
+        <p class="htv-label">En vivo el <span data-fecha="corta">lunes 14 de diciembre</span></p>
+        <h2 class="htv-h2">Qué vas a ver en la clase</h2>
+      </div>
+      <div class="htv-lad htv-reveal">
+        <div class="htv-rung"><div class="htv-rung__card">
+          <span class="htv-rung__n" aria-hidden="true">01</span>
+          <div><h3>Por qué vivís a mil</h3>
+            <ul><li><b>Por qué estás a mil todo el día</b> y tu mente sigue andando a la noche.</li>
+                <li><b>Qué procesos de tu cerebro quedan abiertos</b> en segundo plano y te comen la batería.</li></ul></div>
+        </div></div>
+        <div class="htv-rung"><div class="htv-rung__card">
+          <span class="htv-rung__n" aria-hidden="true">02</span>
+          <div><h3>Lo que explica poco</h3>
+            <ul><li><b>Por qué el «soy así»</b> y la «falta de fuerza de voluntad» explican poco, y qué hacer en su lugar.</li></ul></div>
+        </div></div>
+        <div class="htv-rung"><div class="htv-rung__card">
+          <span class="htv-rung__n" aria-hidden="true">03</span>
+          <div><h3>Por dónde arrancar</h3>
+            <ul><li><b>Con qué herramientas del libro empezar</b>: ejercicios, plantillas y un semáforo para medir cómo vas.</li>
+                <li><b>Los primeros 7 días:</b> un paso de 15 minutos por día.</li></ul></div>
+        </div></div>
+      </div>
+      <div class="htv-cta-row htv-reveal">
+        <button type="button" class="htv-btn" data-abrir-registro>RESERVAR MI LUGAR <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ EL LIBRO ═══ -->
+  <section class="htv-sec htv-book-sec">
+    <div class="htv-wrap">
+      <div class="htv-head htv-reveal">
+        <p class="htv-label">El libro</p>
+      </div>
+      <div class="htv-book-grid htv-reveal">
+        <div class="htv-visual" aria-hidden="true">
+          <span class="htv-tagdate">Lun 14/12<br>19 h</span>
+          <div class="htv-book">
+            <div class="pages"></div>
+            <div class="htv-bcover">
+              <span class="t">Hackea</span><span class="t">Tu</span><span class="t v">Vida</span>
+              <div class="subt">Neurociencia aplicada para personas sin tiempo</div>
+              <img class="ppl" src="https://hackeatuvida.netlify.app/assets/tapa-autores.webp" width="528" height="473" loading="lazy" alt="">
+            </div>
+          </div>
+        </div>
+        <div>
+          <blockquote class="htv-quote">Doce pestañas abiertas, tres conversaciones a la vez, y a la noche seguís pensando en el mail.</blockquote>
+          <p class="htv-quote-sub"><b>Hackea tu Vida</b> te explica por qué te pasa y te da 33 ejercicios para hacer algo al respecto.</p>
+          <div class="htv-facts">
+            <div class="htv-fact"><span class="n">12</span><b>Capítulos</b><p>Cada uno con diagnóstico, explicación, 3 ejercicios y un semáforo.</p></div>
+            <div class="htv-fact"><span class="n">33</span><b>Ejercicios</b><p>Con plantilla. Este libro se usa con lapicera.</p></div>
+            <div class="htv-fact"><span class="n">7</span><b>Días para arrancar</b><p>Un primer paso de 15 minutos por día.</p></div>
+          </div>
+        </div>
+      </div>
+      <div class="htv-insight htv-reveal">
+        <p><strong>En cada capítulo, un ejercicio para tu equipo y otro para tu casa.</strong> Cada estudio con autor, año e institución, y notas para que lo busques. Si te registrás, también podés descargar gratis el primer capítulo.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- ═══ CIERRE ═══ -->
+<section class="htv-final">
+  <div class="htv-wrap">
+    <h2 class="htv-h2 htv-reveal">En vivo el <span data-fecha="diaYNumero">lunes 14</span> vas a ver por qué tu mente no corta y <em>con qué ejercicio del libro empezar.</em></h2>
+    <p class="htv-final__sub htv-reveal">La clase es gratis. El link llega por el grupo de WhatsApp.</p>
+    <div class="htv-reveal">
+      <button type="button" class="htv-btn" data-abrir-registro>QUIERO MI LUGAR <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg></button>
+      <p class="htv-final__date"><span class="htv-dot"></span><span data-fecha="completa">Lunes 14 de diciembre · 19:00 h (Argentina) · En vivo</span></p>
+      <p class="htv-local" data-local hidden></p>
+    </div>
+  </div>
+</section>
+
+<footer class="htv-foot">
+  <img class="htv-foot__logo" src="https://files.leadconnectorhq.com/file/6a3f0c995aefbd076baafaff/nuevo-logo-nfmazulnavy.png" width="407" height="151" loading="lazy" alt="Nico Fernández Miranda" onerror="this.remove()">
+  <p>Hackea tu Vida · Nico Fernández Miranda y Pierina Monte Riso</p>
+  <p class="htv-label">La vida se hackea todos los días</p>
+  <!-- ⚠️ Sumar acá el link a la política de privacidad cuando esté la URL. -->
+</footer>
+
+<div class="htv-sticky" id="htv-sticky"><button type="button" class="htv-btn" data-abrir-registro>Reservá tu lugar</button></div>
+
+<!-- ═══ POPUP DE REGISTRO ═══ -->
+<div class="htv-modal" id="htv-modal" hidden aria-hidden="true">
+  <div class="htv-modal__bg" data-cerrar-registro></div>
+  <div class="htv-modal__panel" role="dialog" aria-modal="true" aria-labelledby="htv-modal-title">
+    <div class="htv-modal__top"><button type="button" class="htv-modal__close" data-cerrar-registro aria-label="Cerrar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+    <p class="htv-steps htv-label"><b>01</b>Tus datos · <b>02</b>El grupo · <b>03</b>La clase</p>
+    <h2 id="htv-modal-title">Reservá tu lugar en la clase de <span>Hackea tu Vida</span></h2>
+    <p class="htv-modal__intro">Completá tus datos y entrá al grupo de WhatsApp: ahí te llega el link y los recursos de la clase. Además, podés descargar gratis el <b>primer capítulo</b>.</p>
+    <div class="htv-form">
+      <!-- El src se arma al abrir el popup: le pasa al form los UTM de la página -->
+      <iframe
+        data-src="https://api.leadconnectorhq.com/widget/form/cyOhkQqCvXblBUyvKcxJ"
+        id="inline-cyOhkQqCvXblBUyvKcxJ"
+        data-layout='{"id":"INLINE"}' data-trigger-type="alwaysShow" data-trigger-value=""
+        data-activation-type="alwaysActivated" data-activation-value=""
+        data-deactivation-type="neverDeactivate" data-deactivation-value=""
+        data-form-name="Registro Landing Hackea tu Vida" data-height="auto"
+        data-layout-iframe-id="inline-cyOhkQqCvXblBUyvKcxJ" data-form-id="cyOhkQqCvXblBUyvKcxJ"
+        title="Registro Landing Hackea tu Vida"></iframe>
+    </div>
+    <p class="htv-modal__note htv-label">Registro gratis · Solo te escribimos por novedades del libro</p>
+  </div>
+</div>
+
+</div><!-- /.htv -->
+
+<script>
+/* ============================================================
+   CONFIG: lo único que se cambia.
+   ============================================================ */
+var CONFIG = {
+  CLASE_INICIO: "2026-12-14T19:00:00-03:00",   // lunes 14/12, 19 h de Argentina
+  VARIANTE: "b",                                 // viaja al form y al webhook como variante=b
+  WEBHOOK_VISITA_URL: "https://n8n.srv1723793.hstgr.cloud/webhook/5c875466-1a48-4c52-9b3b-bbafa193a81c"
+};
+
+(function(){
+  var inicio = new Date(CONFIG.CLASE_INICIO);
+  var ART = "America/Argentina/Buenos_Aires";
+
+  /* Cuenta regresiva en la barra */
+  var cd = {}; ["d","h","m","s"].forEach(function(k){ cd[k] = document.querySelector('[data-cd="'+k+'"]'); });
+  var dos = function(n){ return String(n).padStart(2,"0"); };
+  function tick(){
+    var falta = Math.max(0, inicio - Date.now()), s = Math.floor(falta/1000);
+    cd.d.textContent = dos(Math.floor(s/86400)); cd.h.textContent = dos(Math.floor(s%86400/3600));
+    cd.m.textContent = dos(Math.floor(s%3600/60)); cd.s.textContent = dos(s%60);
+    if (falta <= 0) {
+      var lbl = document.querySelector(".htv-nav__lbl"); if (lbl) lbl.textContent = "La clase ya empezó: el link está en el grupo de WhatsApp";
+      clearInterval(reloj);
+    }
+  }
+  tick(); var reloj = setInterval(tick, 1000);
+
+  /* Hora de la clase en el huso de la persona, si no es Argentina */
+  try {
+    var o = { weekday:"long", day:"numeric", month:"numeric", hour:"2-digit", minute:"2-digit", hourCycle:"h23" };
+    var fmt = function(tz){ var x = Object.assign({}, o); if (tz) x.timeZone = tz; var p = {};
+      new Intl.DateTimeFormat("es-AR", x).formatToParts(inicio).forEach(function(q){ p[q.type] = q.value; });
+      return p.weekday + " " + p.day + "/" + p.month + " a las " + p.hour + ":" + p.minute + " h"; };
+    var local = fmt();
+    if (local !== fmt(ART)) {
+      document.querySelectorAll("[data-local]").forEach(function(el){ el.innerHTML = "En tu horario: <strong>" + local + "</strong>"; el.hidden = false; });
+    }
+  } catch(_) {}
+
+  /* Popup de registro: el src del form lleva los UTM de la página y la variante */
+  var modal = document.getElementById("htv-modal"), ifr = document.getElementById("inline-cyOhkQqCvXblBUyvKcxJ");
+  function abrir(){
+    if (!ifr.getAttribute("src")) {
+      var p = new URLSearchParams(location.search); p.set("variante", CONFIG.VARIANTE);
+      ifr.setAttribute("src", ifr.getAttribute("data-src") + "?" + p.toString());
+    }
+    modal.hidden = false; modal.setAttribute("aria-hidden","false"); document.documentElement.classList.add("htv-modal-open");
+  }
+  function cerrar(){ modal.hidden = true; modal.setAttribute("aria-hidden","true"); document.documentElement.classList.remove("htv-modal-open"); }
+  document.querySelectorAll("[data-abrir-registro]").forEach(function(b){ b.addEventListener("click", abrir); });
+  document.querySelectorAll("[data-cerrar-registro]").forEach(function(b){ b.addEventListener("click", cerrar); });
+  document.addEventListener("keydown", function(e){ if (e.key === "Escape" && !modal.hidden) cerrar(); });
+
+  /* Botón fijo abajo (celular): aparece cuando el hero sale de pantalla */
+  var sticky = document.getElementById("htv-sticky"), hero = document.getElementById("htv-hero");
+  if ("IntersectionObserver" in window) {
+    new IntersectionObserver(function(en){ sticky.classList.toggle("htv-on", !en[0].isIntersecting); }).observe(hero);
+    var io = new IntersectionObserver(function(en){ en.forEach(function(x){ if (x.isIntersecting) { x.target.classList.add("htv-vis"); io.unobserve(x.target); } }); }, { threshold:.12 });
+    document.querySelectorAll(".htv-reveal").forEach(function(el){ io.observe(el); });
+  } else {
+    document.querySelectorAll(".htv-reveal").forEach(function(el){ el.classList.add("htv-vis"); });
+  }
+
+  /* Visita a la landing (n8n), igual que la versión A */
+  try {
+    var q = new URLSearchParams(location.search), tz = ART;
+    try { tz = Intl.DateTimeFormat().resolvedOptions().timeZone || tz; } catch(_) {}
+    var payload = JSON.stringify({ email:"", page:location.href, timezone:tz, variante:CONFIG.VARIANTE,
+      utm_source:q.get("utm_source")||"", utm_medium:q.get("utm_medium")||"", utm_campaign:q.get("utm_campaign")||"",
+      utm_content:q.get("utm_content")||"", utm_term:q.get("utm_term")||"", fbclid:q.get("fbclid")||"", gclid:q.get("gclid")||"" });
+    if (navigator.sendBeacon) navigator.sendBeacon(CONFIG.WEBHOOK_VISITA_URL, payload);
+    else fetch(CONFIG.WEBHOOK_VISITA_URL, { method:"POST", headers:{"Content-Type":"application/json"}, body:payload, keepalive:true }).catch(function(){});
+  } catch(_) {}
+})();
+</script>
+<script src="https://link.msgsndr.com/js/form_embed.js"></script>
+<!-- ═══════════ HASTA ACÁ EL CUSTOM CODE DE GHL ═══════════ -->
+
+</body>
+</html>
