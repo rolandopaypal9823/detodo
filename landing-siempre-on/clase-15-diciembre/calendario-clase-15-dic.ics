@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Instituto de Productividad//Clase 15 dic//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:clase-15-dic-2026@nicolasfernandezmiranda.com
+DTSTAMP:20261208T120000Z
+DTSTART:20261215T220000Z
+DTEND:20261215T233000Z
+SUMMARY:Neurociencia para el Alto Rendimiento Profesional · Clase en vivo 
+ con Nico Fernández Miranda
+DESCRIPTION:Entrá a la clase acá: https://zoom-nfm.netlify.app/\n\nMartes
+  15 de diciembre · 19:00 hs (Argentina) · en vivo por Zoom.\nEntrá cinc
+ o minutos antes. Anotador a mano. Celular en otra habitación.\n\nGrupo de
+  WhatsApp (avisos y acceso): https://go.wha.link/clase-15-12-de-neurocienc
+ ia
+LOCATION:https://zoom-nfm.netlify.app/
+URL:https://zoom-nfm.netlify.app/
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:La clase empieza en 30 minutos
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Mañana a esta hora: clase en vivo con Nico
+END:VALARM
+END:VEVENT
+END:VCALENDAR
