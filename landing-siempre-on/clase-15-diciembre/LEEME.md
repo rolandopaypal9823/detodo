@@ -10,7 +10,7 @@ Mismas landings que la del 9/12 (`../clase-09-diciembre/`), con la fecha nueva. 
 
 Ojo: esta clase es un **martes**, no un miércoles como las anteriores. Las fechas de la página se arman solas desde `CONFIG.FECHA`.
 
-**Thank you:** `nfm-clase-paga/thankyou-registro-sin-popup.html`, sin asientos premium, con la clase del martes 15 y el grupo https://go.wha.link/clase-15-12-de-neurociencia. Sale de `nfm-clase-paga/thankyou-oto.html` con `python3 nfm-clase-paga/gen-thankyou-sin-popup.py`.
+**Thank you:** `nfm-clase-paga/thankyou-registro-sin-popup.html`, sin asientos premium, con la clase del martes 15 y el grupo https://go.wha.link/clase-15-12-de-neurociencia (campaña de FunnelChat "Martes 15/12", creada el 9/12). Sale de `nfm-clase-paga/thankyou-oto.html` con `python3 nfm-clase-paga/gen-thankyou-sin-popup.py`.
 
 **Bloques listos para pegar en GHL** (lo que va entre «DESDE ACÁ EMPIEZA» y «HASTA ACÁ»), en `entregas-ghl/`:
 - `landing-15dic-bloque-ghl.html` → `/webinar`;
@@ -20,7 +20,6 @@ Ojo: esta clase es un **martes**, no un miércoles como las anteriores. Las fech
 **QR de agenda:** `qr/qr-calendly-sesion-claridad-clase1512.*` (sesión de claridad, `utm_source=clase1512`).
 
 **Pendiente:**
-- Crear en FunnelChat la campaña de la clase del 15/12 con el slug `clase-15-12-de-neurociencia`. Al 8/12 todavía no existe; la última es la del 9/12. Si el slug queda distinto, hay que cambiar el link en la thank you y en el calendario.
 - El link de Zoom de esta clase en zoom-nfm.netlify.app.
 
 Probado en Chromium headless, en celular y escritorio: sin errores ni scroll horizontal, y las fechas salen como "Mar 15 dic" y "Martes 15 de diciembre".
