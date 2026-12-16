@@ -10,6 +10,7 @@
 - **Cuenta regresiva:** dice "La última clase del año empieza en".
 - **Botón fijo:** dice "Reservá tu lugar · última clase del año".
 - **Título de la clase:** "Tu sistema para liderar 2027".
+- **Etapa C:** ahora completa el form de GHL "FORM etapa c" (`w6wTjXjcIScDip8GuVBr`), con las UTMs, la clase y `etapa=C`. Antes iba al lead magnet.
 - **Quiz:** se sacó la pregunta "¿A qué te dedicás?". Etapa y equipo quedan igual, palabra por palabra, y el campo `dedicacion` ya no se manda al form.
 
 **Títulos:**

@@ -652,13 +652,24 @@ html.nfm-modal-open, html.nfm-modal-open body{ overflow:hidden !important; }
         <!-- La etapa C ya no ve form acá: va a la pantalla "c" (abajo) y de ahí al lead magnet del libro. -->
       </div>
 
-      <!-- Etapa C · no va a la clase ni al grupo: un mensaje y el botón al lead magnet del libro.
-           El link se arma por JS con UTMs (CONFIG.LEAD_MAGNET_URL). -->
+      <!-- Etapa C · no va a la clase ni al grupo: un mensaje y el form "FORM etapa c" de GHL (CONFIG.FORM_C_ID). -->
       <div class="nfm-quiz__step" data-step="c">
         <div class="nfm-quiz__c">
           <h3>Gracias por contarnos dónde estás.</h3>
           <p>Esta clase está pensada para quienes ya tienen un negocio o un equipo funcionando. Para tu momento, Nico preparó algo que te va a servir más.</p>
-          <a class="nfm-btn" id="nfm-c-link" href="https://hackeatuvida.netlify.app/">Quiero el regalo de Nico <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+          <!-- FORM ETAPA C · el src se arma por JS al elegir la C: lleva UTM + clase + etapa=C -->
+          <div class="nfm-reg__form" id="nfm-form-c">
+            <iframe
+              data-src="https://api.leadconnectorhq.com/widget/form/w6wTjXjcIScDip8GuVBr"
+              id="inline-w6wTjXjcIScDip8GuVBr"
+              data-layout="{'id':'INLINE'}" data-trigger-type="alwaysShow" data-trigger-value=""
+              data-activation-type="alwaysActivated" data-activation-value=""
+              data-deactivation-type="neverDeactivate" data-deactivation-value=""
+              data-form-name="FORM etapa c" data-height="undefined"
+              data-layout-iframe-id="inline-w6wTjXjcIScDip8GuVBr" data-form-id="w6wTjXjcIScDip8GuVBr"
+              data-cookie-consent="true" data-cookie-consent-provider="auto"
+              title="FORM etapa c" style="width:100%;height:100%;min-height:520px;border:none;border-radius:15px"></iframe>
+          </div>
         </div>
       </div>
     </div>
@@ -678,7 +689,7 @@ var CONFIG = {
   UTM_CLASE: 'clase-dic22-b',          // etiqueta de campaña para leads sin UTM (va en edicion y utm_campaign)
   HORA_CLASE: 19, MINUTOS_CLASE: 0, OFFSET_ARG: -3,
   FORM_ID: 'kLh5onxCgHdGDA10c8NU', FORM_ALTO_MINIMO: 729,                 // form principal · etapa A o B
-  LEAD_MAGNET_URL: 'https://hackeatuvida.netlify.app/'                     // adonde va la etapa C
+  FORM_C_ID: 'w6wTjXjcIScDip8GuVBr'                                       // form de la etapa C ("FORM etapa c")
 };
 
 var DIAS=['Domingo','Lunes','Martes','Miércoles','Jueves','Viernes','Sábado'];
@@ -749,6 +760,7 @@ document.addEventListener('click', function(e){
   opt.classList.add('nfm-sel'); resp[q]=v;
   var btn=document.getElementById(q==='etapa'?'nfm-next1':'nfm-next2'); if(btn) btn.disabled=false;
   if(q==='etapa' && v!=='C') calentarForm(CONFIG.FORM_ID);
+  if(q==='etapa' && v==='C') calentarForm(CONFIG.FORM_C_ID);
   if(q==='equipo') cargarForm();
 });
 var n1=document.getElementById('nfm-next1'), n2=document.getElementById('nfm-next2');
@@ -758,10 +770,21 @@ if(n1) n1.addEventListener('click', function(){ if(!resp.etapa) return; if(resp.
 /* Etapa C: el link al lead magnet lleva UTMs para saber de qué clase y de qué anuncio vino.
    El evento "EtapaC" del pixel es sólo para contar cuántos C trae cada anuncio en Meta: no se optimiza por él. */
 function irAEtapaC(){
-  var p=['utm_source=landing-clase','utm_medium=etapa-c','utm_campaign='+encodeURIComponent(CONFIG.UTM_CLASE)];
-  var ad=qs('utm_content'); if(ad) p.push('utm_content='+encodeURIComponent(ad));
-  var base=CONFIG.LEAD_MAGNET_URL, link=document.getElementById('nfm-c-link');
-  if(link) link.href = base+(base.indexOf('?')===-1?'?':'&')+p.join('&');
+  /* la etapa C ve su propio form de GHL ("FORM etapa c"), con las mismas UTMs que el form principal + etapa=C */
+  var ifr=document.getElementById('inline-'+CONFIG.FORM_C_ID);
+  if(ifr){
+    var pasar=['utm_source','utm_medium','utm_campaign','utm_content','utm_term','utm_id','fbclid','gclid','ttclid','ad_id','adset_id','campaign_id','ref'];
+    var p=[], i, v, tieneSource=false, tieneCampaign=false;
+    for(i=0;i<pasar.length;i++){ v=qs(pasar[i]); if(v){ p.push(encodeURIComponent(pasar[i])+'='+encodeURIComponent(v)); if(pasar[i]==='utm_source') tieneSource=true; if(pasar[i]==='utm_campaign') tieneCampaign=true; } }
+    if(!tieneSource) p.push('utm_source=directo');
+    if(!tieneCampaign) p.push('utm_campaign='+encodeURIComponent(CONFIG.UTM_CLASE));
+    p.push('clase_fecha='+CONFIG.FECHA);
+    p.push('edicion='+encodeURIComponent(CONFIG.UTM_CLASE));
+    p.push('etapa=C');
+    var base=ifr.getAttribute('data-src');
+    var url=base+(base.indexOf('?')===-1?'?':'&')+p.join('&');
+    if(ifr.getAttribute('src')!==url) ifr.src=url;
+  }
   irPaso('c'); marcarProgreso(4);
   try{ window.sessionStorage.setItem('nfm_etapa','C'); }catch(err){}
   try{ if(window.fbq) fbq('trackCustom','EtapaC',{ edicion:CONFIG.UTM_CLASE }); }catch(err){}
