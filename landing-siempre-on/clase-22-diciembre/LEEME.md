@@ -2,8 +2,8 @@
 
 | Archivo | Qué es |
 |---|---|
-| `index-popup.html` | Variante A, completa y con video. `UTM_CLASE: 'clase-dic22-a'`. |
-| `index-popup-b.html` | Variante B: la misma A, sin video y sin la escalera. `UTM_CLASE: 'clase-dic22-b'`. |
+| `index-popup.html` | Variante A, completa y sin video. `UTM_CLASE: 'clase-dic22-a'`. |
+| `index-popup-b.html` | Variante B: la misma A sin la escalera, con otro título y un subtítulo más corto. `UTM_CLASE: 'clase-dic22-b'`. |
 
 **Cambios respecto del 15/12 (en las dos variantes):**
 - **Aviso al entrar:** "Es la última clase en vivo del año". Aparece una vez por sesión y su botón abre el registro.
@@ -16,7 +16,9 @@
 - **A:** "Cada año pagás el sobreprecio de ser productivo. Este 2027 armá tu sistema de neurociencia."
 - **B:** "Liderar todo 2026 te costó estrés, ansiedad y salud. Diseñá tu sistema de neurociencia antes de empezar 2027."
 
-**Subtítulo (el mismo en las dos):** "En 2026 volviste a pagar tu crecimiento con ansiedad, estrés y salud mental. Aprendé los 3 pilares de la neurociencia aplicada para crecer sin que todo dependa de vos."
+**Subtítulos:**
+- **A:** "En 2026 volviste a pagar tu crecimiento con ansiedad, estrés y salud mental. Aprendé los 3 pilares de la neurociencia aplicada para crecer sin que todo dependa de vos."
+- **B:** "Aprendé los 3 pilares de la neurociencia aplicada para crecer sin que todo dependa de vos."
 
 **Medición:** la variante ganadora es la que tenga más registros con equipo a cargo (nivel alto) cada 100 visitas. Los datos salen de:
 - las visitas: GHL → Funnels → Stats de cada página;
