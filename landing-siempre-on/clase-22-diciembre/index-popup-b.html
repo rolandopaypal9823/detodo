@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Dejá de sobrecargarte con todo · Neurociencia para el Alto Rendimiento Profesional · Clase en vivo con Nico Fernández Miranda</title>
-<meta name="description" content="Clase en vivo con Nico Fernández Miranda para profesionales y empresarios que sienten que todo pasa por ellos: cómo armar un sistema basado en neurociencia que sostenga lo que construiste.">
+<title>Tu equipo funcionó, vos lo pagaste · Última clase del año con Nico Fernández Miranda</title>
+<meta name="description" content="Última clase en vivo del año con Nico Fernández Miranda, para líderes de equipo, de pyme o de un área corporativa.">
 
 
 </head>
@@ -404,7 +404,7 @@ html.nfm-modal-open, html.nfm-modal-open body{ overflow:hidden !important; }
 <nav class="nfm-nav" id="nfm-nav">
   <div class="nfm-container nfm-nav__inner">
     <div class="nfm-nav__cd" aria-label="Cuenta regresiva para la clase">
-      <span class="nfm-nav__cd-lbl">La clase empieza en</span>
+      <span class="nfm-nav__cd-lbl">La última clase del año empieza en</span>
       <div class="nfm-nav__cd-t">
         <span><b id="nfm-cd-days">00</b><i>días</i></span>
         <span><b id="nfm-cd-hours">00</b><i>hs</i></span>
@@ -423,9 +423,10 @@ html.nfm-modal-open, html.nfm-modal-open body{ overflow:hidden !important; }
       <img src="https://nicolasfernandezmiranda.com/wp-content/uploads/2025/10/tedx-speaking-sVwipZ23.jpg" alt="Nico Fernández Miranda en la charla TED" loading="eager">
     </div>
     <div class="nfm-hero__inner">
-      <span class="nfm-hero__tag"><span class="nfm-dot"></span> Para profesionales y empresarios que sienten que todo pasa por ellos</span>
-      <h1 class="nfm-hero__title">[TÍTULO]</h1>
-      <p class="nfm-hero__event">Neurociencia para el Alto Rendimiento Profesional</p>
+      <span class="nfm-hero__tag"><span class="nfm-dot"></span> Última clase en vivo del año</span>
+      <h1 class="nfm-hero__title">Este año tu equipo funcionó. <em>Vos lo pagaste con estrés y ansiedad.</em></h1>
+      <p class="nfm-hero__sub">En la última clase del año armás el sistema para que en 2027 no se repita.</p>
+      <p class="nfm-hero__event">Tu sistema para liderar 2027</p>
       <p class="nfm-hero__with">con Nico Fernández Miranda</p>
       <p class="nfm-hero__pill"><span data-nfm-fecha="pill">Mar 22 dic · 19:00 hs (Arg) · Zoom</span><span class="nfm-hero__local" data-nfm-local hidden></span></p>
       <div class="nfm-hero__cta-wrap">
@@ -475,8 +476,33 @@ html.nfm-modal-open, html.nfm-modal-open body{ overflow:hidden !important; }
 
 <footer class="nfm-footer"><div class="nfm-container"><p>© Nicolás Fernández Miranda · Instituto de Productividad · Todos los derechos reservados.</p></div></footer>
 
-<div class="nfm-sticky" id="nfm-sticky"><button class="nfm-btn" data-abrir-registro>Reservá tu lugar</button></div>
+<div class="nfm-sticky" id="nfm-sticky"><button class="nfm-btn" data-abrir-registro>Reservá tu lugar · última clase del año</button></div>
 
+
+<!-- ═══ AVISO DE ENTRADA · última clase del año. Aparece una vez por sesión, al segundo de entrar. ═══ -->
+<style>
+.nfm-aviso{ position:fixed; inset:0; z-index:99998; display:flex; align-items:center; justify-content:center; padding:20px; }
+.nfm-aviso[hidden]{ display:none !important; }
+.nfm-aviso__bg{ position:absolute; inset:0; background:rgba(8,31,51,0.78); }
+.nfm-aviso__box{ position:relative; width:100%; max-width:420px; background:#fff; border-radius:20px; padding:30px 24px 22px; text-align:center; box-shadow:0 30px 80px rgba(0,0,0,0.45); }
+.nfm-aviso__x{ position:absolute; top:10px; right:10px; width:34px; height:34px; border-radius:50%; border:1px solid #d8dde4; background:#fff; color:#0C3452; font-size:18px; line-height:1; cursor:pointer; }
+.nfm-aviso__tag{ display:inline-block; font-family:var(--nfm-font-h); font-size:0.72rem; font-weight:700; letter-spacing:0.12em; text-transform:uppercase; color:#FF6602; margin-bottom:10px; }
+.nfm-aviso__t{ font-family:var(--nfm-font-h); font-size:1.45rem; font-weight:700; color:#0C3452; line-height:1.2; margin:0 0 10px; }
+.nfm-aviso__p{ font-size:1rem; color:#5A6B7E; line-height:1.5; margin:0 0 18px; }
+.nfm-aviso .nfm-btn{ width:100%; justify-content:center; }
+.nfm-aviso__no{ display:inline-block; margin-top:12px; background:none; border:0; color:#8A98A8; font-size:0.9rem; text-decoration:underline; cursor:pointer; }
+</style>
+<div class="nfm-aviso" id="nfm-aviso" hidden aria-hidden="true">
+  <div class="nfm-aviso__bg" data-cerrar-aviso></div>
+  <div class="nfm-aviso__box" role="dialog" aria-modal="true" aria-labelledby="nfm-aviso-t">
+    <button type="button" class="nfm-aviso__x" data-cerrar-aviso aria-label="Cerrar">×</button>
+    <span class="nfm-aviso__tag"><span data-nfm-fecha="larga">Martes 22 de diciembre</span> · 19 hs (Arg)</span>
+    <p class="nfm-aviso__t" id="nfm-aviso-t">Es la última clase en vivo del año</p>
+    <p class="nfm-aviso__p">Armá ahora tu sistema para que 2027 no te cueste lo mismo que 2026.</p>
+    <button type="button" class="nfm-btn" id="nfm-aviso-si">QUIERO MI LUGAR</button>
+    <button type="button" class="nfm-aviso__no" data-cerrar-aviso>Ahora no</button>
+  </div>
+</div>
 
 <!-- ═══ POPUP DE REGISTRO (quiz + form) ═══ -->
 <div class="nfm-modal" id="nfm-modal" hidden aria-hidden="true">
@@ -487,9 +513,9 @@ html.nfm-modal-open, html.nfm-modal-open body{ overflow:hidden !important; }
     <div class="nfm-quiz" id="nfm-quiz">
       <div class="nfm-alerta" role="note">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5 2.5 20h19L12 3.5z"/><path d="M12 9.5v5"/><circle cx="12" cy="17.2" r="0.9" fill="currentColor" stroke="none"/></svg>
-        <p><strong>Clase en vivo exclusiva</strong> para empresarios, líderes y profesionales que trabajan con alta exigencia y presión.</p>
+        <p><strong>Última clase en vivo del año</strong>, para quienes tienen personas a cargo.</p>
       </div>
-      <div class="nfm-quiz__prog" aria-hidden="true"><span id="nfm-p1"></span><span id="nfm-p2"></span><span id="nfm-p3"></span><span id="nfm-p4"></span></div>
+      <div class="nfm-quiz__prog" aria-hidden="true"><span id="nfm-p1"></span><span id="nfm-p2"></span><span id="nfm-p3"></span></div>
 
       <!-- Paso 1 -->
       <div class="nfm-quiz__step nfm-on" data-step="1">
@@ -510,13 +536,6 @@ html.nfm-modal-open, html.nfm-modal-open body{ overflow:hidden !important; }
       </div>
 
       <!-- Paso 3 · form -->
-      <!-- Paso 3 · a qué se dedica (texto libre) -->
-      <div class="nfm-quiz__step" data-step="3">
-        <p class="nfm-quiz__q">¿A qué te dedicás, específicamente?</p>
-        <p class="nfm-quiz__help">Este dato le permite a Nico traer ejemplos prácticos aplicados a tu situación.</p>
-        <input type="text" class="nfm-quiz__input" id="nfm-dedicacion" maxlength="120" autocomplete="organization-title" placeholder="Ej.: dueño de una clínica · gerente comercial · abogada con estudio propio">
-        <div class="nfm-quiz__actions"><button type="button" class="nfm-btn" id="nfm-next3" disabled>Ver mi lugar <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg></button></div>
-      </div>
 
       <!-- Paso 4 · form -->
       <div class="nfm-quiz__step" data-step="4">
@@ -612,7 +631,7 @@ FECHAS.completa = FECHAS.larga+' · '+FECHAS.hora+' · En vivo por Zoom';
 })();
 
 /* ─── QUIZ ───
-   Etapa A o B → pregunta del equipo → a qué se dedica → FORM PRINCIPAL.
+   Etapa A o B → pregunta del equipo → FORM PRINCIPAL (sin la pregunta de profesión desde el 22/12).
    Etapa C     → pantalla "c": mensaje + botón al lead magnet del libro (no ve form ni la clase).
    Las respuestas viajan al form como etapa, equipo, califica, nivel y dedicacion,
    y quedan en sessionStorage para que la thank you page sepa a quién le habla. */
@@ -633,6 +652,7 @@ document.addEventListener('click', function(e){
   opt.classList.add('nfm-sel'); resp[q]=v;
   var btn=document.getElementById(q==='etapa'?'nfm-next1':'nfm-next2'); if(btn) btn.disabled=false;
   if(q==='etapa' && v!=='C') calentarForm(CONFIG.FORM_ID);
+  if(q==='equipo') cargarForm();
 });
 var n1=document.getElementById('nfm-next1'), n2=document.getElementById('nfm-next2');
 function irADedicacion(){ irPaso(3); var inp=document.getElementById('nfm-dedicacion'); if(inp) setTimeout(function(){ inp.focus(); }, 350); }
@@ -649,7 +669,7 @@ function irAEtapaC(){
   try{ window.sessionStorage.setItem('nfm_etapa','C'); }catch(err){}
   try{ if(window.fbq) fbq('trackCustom','EtapaC',{ edicion:CONFIG.UTM_CLASE }); }catch(err){}
 }
-if(n2) n2.addEventListener('click', function(){ if(resp.etapa && resp.equipo) irADedicacion(); });
+if(n2) n2.addEventListener('click', function(){ if(resp.etapa && resp.etapa!=='C' && resp.equipo) mostrarForm(); });
 var n3=document.getElementById('nfm-next3'), ded=document.getElementById('nfm-dedicacion');
 if(ded){
   ded.addEventListener('input', function(){ resp.dedicacion=ded.value.trim(); if(n3) n3.disabled = resp.dedicacion.length<3;
@@ -683,7 +703,7 @@ function datosForm(){
   return { califica:true, nivel:nivel, formId:CONFIG.FORM_ID, altoMin:CONFIG.FORM_ALTO_MINIMO };
 }
 function cargarForm(){
-  if(!resp.etapa || resp.etapa==='C' || !equipoListo() || resp.dedicacion.length<3) return null;
+  if(!resp.etapa || resp.etapa==='C' || !equipoListo()) return null;
   var d = datosForm();
   var ifr=document.getElementById('inline-'+d.formId); if(!ifr) return null;
   var pasar=['utm_source','utm_medium','utm_campaign','utm_content','utm_term','utm_id','fbclid','gclid','ttclid','ad_id','adset_id','campaign_id','ref'];
@@ -697,7 +717,6 @@ function cargarForm(){
   if(resp.equipo) p.push('equipo='+resp.equipo);
   p.push('califica='+(d.califica?'si':'no'));
   p.push('nivel='+d.nivel);
-  p.push('dedicacion='+encodeURIComponent(resp.dedicacion));
   var base=ifr.getAttribute('data-src')||('https://api.leadconnectorhq.com/widget/form/'+d.formId);
   var url = base+(base.indexOf('?')===-1?'?':'&')+p.join('&');
   if(ifr.getAttribute('src') !== url){ ifr.src = url; ifr.style.minHeight = d.altoMin+'px'; }
@@ -797,6 +816,21 @@ document.addEventListener('click', function(e){
   var ab=e.target.closest?e.target.closest('[data-abrir-registro]'):null; if(ab){ e.preventDefault(); abrirRegistro(); return; }
   var a=e.target.closest?e.target.closest('a[href^="#"]'):null; if(a){ var href=a.getAttribute('href'); if(href.length>1){ e.preventDefault(); scrollToId(href.slice(1)); } }
 });
+})();
+
+/* ─── AVISO DE ENTRADA ─── una vez por sesión. "Quiero mi lugar" cierra el aviso y abre el registro. */
+(function(){
+  var av=document.getElementById('nfm-aviso'); if(!av) return;
+  var visto=false; try{ visto = window.sessionStorage.getItem('nfm_aviso_22dic')==='1'; }catch(err){}
+  function cerrar(){ av.hidden=true; av.setAttribute('aria-hidden','true'); }
+  var cs=av.querySelectorAll('[data-cerrar-aviso]'); for(var i=0;i<cs.length;i++) cs[i].addEventListener('click', cerrar);
+  var si=document.getElementById('nfm-aviso-si'); if(si) si.addEventListener('click', function(){ cerrar(); var bt=document.querySelector('[data-abrir-registro]'); if(bt) bt.click(); });
+  if(visto) return;
+  setTimeout(function(){
+    var md=document.getElementById('nfm-modal'); if(md && !md.hidden) return;
+    av.hidden=false; av.setAttribute('aria-hidden','false');
+    try{ window.sessionStorage.setItem('nfm_aviso_22dic','1'); }catch(err){}
+  }, 1200);
 })();
 </script>
 
