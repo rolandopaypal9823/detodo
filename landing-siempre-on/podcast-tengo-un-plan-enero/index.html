@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Empieza 2027 con un sistema · Clase con Nico Fernández Miranda</title>
+<meta name="description" content="Clase gratuita en vivo con Nico Fernández Miranda, después de su episodio en Tengo un Plan.">
+</head>
+<body>
+
+<!-- ═══════════ DESDE ACÁ EMPIEZA LO QUE VA EN EL CUSTOM CODE DE GHL ═══════════ -->
+<!-- LANDING POST-PODCAST · Nico en Tengo un Plan · clase de enero 2027.
+     Estructura copiada de tengounplanformacion.com/salud: hero con form, frase, 3 pilares, 3 pasos, dudas, CTA final.
+     Datos pendientes marcados entre corchetes: [FECHA], [HORA], [FORM_ID]. Ver LEEME.md -->
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=DM+Sans:wght@400;500;600&display=swap');
+.tup{ --navy:#081F33; --navy-2:#0E2E4A; --card:#10304D; --line:rgba(255,255,255,0.10); --orange:#FF6602; --txt:#fff; --mute:rgba(255,255,255,0.70);
+  background:var(--navy); color:var(--txt); font-family:'DM Sans',system-ui,sans-serif; line-height:1.55; -webkit-font-smoothing:antialiased; }
+.tup *{ box-sizing:border-box; }
+.tup h1,.tup h2,.tup h3{ font-family:'Space Grotesk',sans-serif; letter-spacing:-0.02em; margin:0; }
+.tup p{ margin:0; }
+.tup__wrap{ max-width:560px; margin:0 auto; padding:0 20px; }
+.tup__top{ padding:22px 0 0; font-family:'Space Grotesk',sans-serif; font-weight:700; font-size:0.95rem; color:var(--mute); }
+.tup__top b{ color:#fff; }
+.tup__hero{ padding:28px 0 40px; }
+.tup__tag{ display:inline-flex; align-items:center; gap:8px; border:1px solid rgba(255,102,2,0.55); color:var(--orange); border-radius:999px; padding:7px 14px; font-size:0.74rem; font-weight:700; letter-spacing:0.12em; text-transform:uppercase; margin-bottom:20px; }
+.tup__tag::before{ content:""; width:7px; height:7px; border-radius:50%; background:var(--orange); }
+.tup__hero h1{ font-size:clamp(2rem,7vw,2.8rem); line-height:1.08; margin-bottom:16px; }
+.tup__hero h1 em{ font-style:normal; color:var(--orange); }
+.tup__sub{ color:var(--mute); font-size:1.05rem; margin-bottom:22px; }
+.tup__form{ background:#fff; border-radius:16px; padding:6px; min-height:300px; }
+.tup__form iframe{ width:100%; min-height:300px; border:0; border-radius:12px; display:block; }
+.tup__ph{ color:#0C3452; font-size:0.9rem; padding:24px 16px; text-align:center; }
+.tup__micro{ color:var(--mute); font-size:0.85rem; margin-top:10px; }
+.tup__photo{ border-radius:20px; overflow:hidden; margin-top:30px; aspect-ratio:4/5; }
+.tup__photo img{ width:100%; height:100%; object-fit:cover; object-position:center 30%; display:block; }
+.tup__quote{ background:var(--orange); color:#fff; border-radius:22px; padding:30px 24px; margin:8px 0 56px; }
+.tup__quote p{ font-family:'Space Grotesk',sans-serif; font-weight:700; font-size:1.5rem; line-height:1.2; }
+.tup__quote span{ display:block; margin-top:12px; font-size:0.9rem; font-weight:600; opacity:0.9; }
+.tup__eye{ color:var(--orange); font-size:0.74rem; font-weight:700; letter-spacing:0.16em; text-transform:uppercase; text-align:center; margin-bottom:10px; }
+.tup__h2{ font-size:clamp(1.7rem,6vw,2.2rem); line-height:1.12; text-align:center; margin-bottom:10px; }
+.tup__lede{ color:var(--mute); text-align:center; margin-bottom:26px; }
+.tup__sec{ padding:0 0 56px; }
+.tup__card{ background:var(--card); border:1px solid var(--line); border-radius:18px; padding:22px 20px; margin-bottom:14px; }
+.tup__card h3{ font-size:1.15rem; margin-bottom:6px; }
+.tup__card p{ color:var(--mute); }
+.tup__big{ font-family:'Space Grotesk',sans-serif; font-weight:700; font-size:clamp(1.8rem,7vw,2.4rem); line-height:1.1; padding:8px 0 56px; }
+.tup__big span{ display:block; margin-top:12px; font-family:'DM Sans',sans-serif; font-weight:500; font-size:0.95rem; color:var(--mute); }
+.tup__step{ border-top:1px solid var(--line); padding:20px 0; }
+.tup__step b{ display:block; color:var(--orange); font-size:0.78rem; letter-spacing:0.14em; margin-bottom:6px; }
+.tup__step h3{ font-size:1.1rem; margin-bottom:4px; }
+.tup__step p{ color:var(--mute); }
+.tup__bio{ display:flex; gap:16px; align-items:center; }
+.tup__bio img{ width:84px; height:84px; border-radius:50%; object-fit:cover; flex-shrink:0; }
+.tup__bio p{ color:var(--mute); }
+.tup__faq details{ border-top:1px solid var(--line); padding:16px 0; }
+.tup__faq summary{ cursor:pointer; font-weight:600; list-style:none; display:flex; justify-content:space-between; gap:12px; }
+.tup__faq summary::after{ content:"+"; color:var(--orange); font-weight:700; }
+.tup__faq details[open] summary::after{ content:"–"; }
+.tup__faq details p{ color:var(--mute); margin-top:8px; }
+.tup__final{ background:var(--navy-2); border-radius:24px; padding:32px 20px; margin-bottom:40px; text-align:center; }
+.tup__final .tup__micro{ text-align:center; }
+.tup__foot{ color:var(--mute); font-size:0.82rem; padding:0 0 32px; }
+.tup__btn{ display:block; width:100%; text-align:center; background:var(--orange); color:#fff; font-weight:700; border-radius:12px; padding:16px; text-decoration:none; font-family:'Space Grotesk',sans-serif; }
+</style>
+
+<div class="tup">
+<div class="tup__wrap">
+
+  <div class="tup__top"><b>Nico Fernández Miranda</b> × Tengo un Plan</div>
+
+  <!-- HERO + FORM -->
+  <section class="tup__hero" id="registro">
+    <span class="tup__tag">Clase gratuita en vivo · Enero</span>
+    <h1>Empieza 2027 sin pagar el <em>sobreprecio de ser productivo</em>.</h1>
+    <p class="tup__sub">Lo que hablamos en el podcast, aplicado: los 3 pilares de la neurociencia para armar tu sistema antes de que arranque el año.</p>
+    <div class="tup__form">
+      <!-- FORM de GHL: reemplazar [FORM_ID] por el id del form (nombre + email). -->
+      <div class="tup__ph">[FORM DE GHL · nombre y email]</div>
+    </div>
+    <p class="tup__micro">Es gratis. [FECHA] · [HORA] (España) · En vivo por Zoom.</p>
+    <div class="tup__photo"><img src="https://nicolasfernandezmiranda.com/wp-content/uploads/2025/10/tedx-speaking-sVwipZ23.jpg" alt="Nico Fernández Miranda en su charla TEDx" loading="lazy"></div>
+  </section>
+
+  <!-- FRASE -->
+  <div class="tup__quote">
+    <p>“¿De qué sirve que me vaya bien si lo estoy pasando mal?”</p>
+    <span>Nico Fernández Miranda</span>
+  </div>
+
+  <!-- LOS 3 PILARES -->
+  <section class="tup__sec">
+    <p class="tup__eye">Qué vas a ver en la clase</p>
+    <h2 class="tup__h2">Los 3 pilares de tu sistema</h2>
+    <p class="tup__lede">Herramientas para aplicar esa misma noche.</p>
+    <div class="tup__card"><h3>Mente</h3><p>Descarga mental para tener claro qué priorizar y que la mente se apague a la noche.</p></div>
+    <div class="tup__card"><h3>Cuerpo</h3><p>Luz, ritmo circadiano y un sueño que repare de verdad.</p></div>
+    <div class="tup__card"><h3>Método</h3><p>Concentración, delegación e inteligencia artificial para que lo importante salga primero.</p></div>
+  </section>
+
+  <!-- FRASE GRANDE -->
+  <p class="tup__big">La mejor forma de predecir el futuro es diseñarlo.<span>Nico Fernández Miranda</span></p>
+
+  <!-- CÓMO ENTRAS -->
+  <section class="tup__sec">
+    <p class="tup__eye">Cómo entras</p>
+    <h2 class="tup__h2">Tres pasos y estás dentro</h2>
+    <div class="tup__step"><b>PASO 01</b><h3>Dejas tu nombre y tu correo</h3><p>Nada más.</p></div>
+    <div class="tup__step"><b>PASO 02</b><h3>Te llega el acceso</h3><p>Al enviar el formulario te mandamos el link de la clase.</p></div>
+    <div class="tup__step"><b>PASO 03</b><h3>Te conectas el [FECHA]</h3><p>Con algo para anotar. Sales con tu sistema armado para 2027.</p></div>
+  </section>
+
+  <!-- QUIÉN ES NICO -->
+  <section class="tup__sec">
+    <div class="tup__card tup__bio">
+      <img src="https://nicolasfernandezmiranda.com/wp-content/uploads/2026/09/charlated.jpg" alt="Nico Fernández Miranda" loading="lazy">
+      <p>Fue dueño de un estudio contable donde todo pasaba por él. Hoy dirige el Instituto de Productividad, con un equipo de más de 40 personas. Autor de <em>Hackea tu cerebro</em> y speaker TEDx.</p>
+    </div>
+  </section>
+
+  <!-- DUDAS -->
+  <section class="tup__sec tup__faq">
+    <p class="tup__eye">Dudas</p>
+    <h2 class="tup__h2">Lo que suelen preguntarnos</h2>
+    <details><summary>¿Cuánto cuesta?</summary><p>Nada. La clase es gratuita.</p></details>
+    <details><summary>¿Cuándo es?</summary><p>[FECHA] a las [HORA] de España, en vivo por Zoom.</p></details>
+    <details><summary>¿Necesito haber escuchado el podcast?</summary><p>No. La clase se entiende sola.</p></details>
+    <details><summary>¿Qué haréis con mi correo?</summary><p>Te escribimos desde el Instituto de Productividad y te das de baja en un clic.</p></details>
+  </section>
+
+  <!-- CTA FINAL -->
+  <section class="tup__final">
+    <p class="tup__eye">Te esperamos dentro</p>
+    <h2 class="tup__h2">Empieza 2027 con un sistema</h2>
+    <p class="tup__lede">Deja tus datos y reserva tu lugar.</p>
+    <a class="tup__btn" href="#registro">Quiero mi lugar</a>
+    <p class="tup__micro">Es gratis. [FECHA] · [HORA] (España).</p>
+  </section>
+
+  <p class="tup__foot">© Nicolás Fernández Miranda · Instituto de Productividad</p>
+</div>
+</div>
+<!-- ═══════════ HASTA ACÁ EL CUSTOM CODE DE GHL ═══════════ -->
+</body>
+</html>
