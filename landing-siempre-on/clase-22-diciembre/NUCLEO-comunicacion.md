@@ -28,7 +28,7 @@ En la creencia que buscamos instalar no aparece la palabra "productivo". Como di
 
 > **H1 (grande):** Dejá de pagar el sobreprecio de ser “productivo” y construí un sistema basado en neurociencia.
 >
-> **Subtítulo:** Aprendé los 3 pilares para facturar más, que las cosas funcionen sin vos y tener tiempo libre, sin seguir pagándolo con estrés, ansiedad y tu salud.
+> **Subtítulo:** Aprendé los 3 pilares para hacer crecer tu empresa o tu carrera, que las cosas funcionen sin vos y tener tiempo libre, sin seguir pagándolo con estrés, ansiedad y tu salud.
 
 - El H1 lleva el dolor (sobreprecio) y la creencia del embudo: necesitás un **sistema**, no más métodos.
 - El subtítulo lleva el deseo y define qué es el sobreprecio. Así el lead frío lo entiende sin haber visto la clase.
@@ -171,7 +171,7 @@ Organizados por ángulo. Cada uno lleva el titular de la sección 2 en la placa,
 
 - **Etiqueta:** CLASE EN VIVO Y GRATUITA · MARTES 22 DE DICIEMBRE · 19 H (ARG)
 - **H1:** Dejá de pagar el sobreprecio de ser “productivo” y construí un sistema basado en neurociencia.
-- **Sub:** Aprendé los 3 pilares para facturar más, que las cosas funcionen sin vos y tener tiempo libre, sin seguir pagándolo con estrés, ansiedad y tu salud.
+- **Sub:** Aprendé los 3 pilares para hacer crecer tu empresa o tu carrera, que las cosas funcionen sin vos y tener tiempo libre, sin seguir pagándolo con estrés, ansiedad y tu salud.
 - **Línea de autoridad:** Clase en vivo con Nicolás Fernández Miranda, director del Instituto de Productividad.
 - **Bullets (los 3 pilares):**
   - **Mente.** Lo que hacés esta noche antes de dormir para que tu mente se apague.
