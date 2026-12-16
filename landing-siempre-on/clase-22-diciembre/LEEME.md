@@ -6,7 +6,7 @@
 | `index-popup-b.html` | Variante B: la misma A sin la escalera, con otro título y un subtítulo más corto. `UTM_CLASE: 'clase-dic22-b'`. |
 
 **Cambios respecto del 15/12 (en las dos variantes):**
-- **Aviso al entrar:** "Es la última clase en vivo del año". Aparece una vez por sesión y su botón abre el registro.
+- **Aviso al entrar:** "Es la última clase en vivo del año". Aparece a los 20 segundos, una vez por sesión, y su botón abre el registro.
 - **Cuenta regresiva:** dice "La última clase del año empieza en".
 - **Botón fijo:** dice "Reservá tu lugar · última clase del año".
 - **Título de la clase:** "Tu sistema para liderar 2027".

@@ -610,7 +610,7 @@ html.nfm-modal-open, html.nfm-modal-open body{ overflow:hidden !important; }
 <div class="nfm-sticky" id="nfm-sticky"><button class="nfm-btn" data-abrir-registro>Reservá tu lugar · última clase del año</button></div>
 
 
-<!-- ═══ AVISO DE ENTRADA · última clase del año. Aparece una vez por sesión, al segundo de entrar. ═══ -->
+<!-- ═══ AVISO DE ENTRADA · última clase del año. Aparece una vez por sesión, a los 20 segundos de entrar. ═══ -->
 <style>
 .nfm-aviso{ position:fixed; inset:0; z-index:99998; display:flex; align-items:center; justify-content:center; padding:20px; }
 .nfm-aviso[hidden]{ display:none !important; }
@@ -961,7 +961,7 @@ document.addEventListener('click', function(e){
     var md=document.getElementById('nfm-modal'); if(md && !md.hidden) return;
     av.hidden=false; av.setAttribute('aria-hidden','false');
     try{ window.sessionStorage.setItem('nfm_aviso_22dic','1'); }catch(err){}
-  }, 1200);
+  }, 20000);
 })();
 </script>
 
