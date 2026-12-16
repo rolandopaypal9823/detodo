@@ -38,3 +38,12 @@ El split test va al 50/50.
 **Ojo:**
 - El form de GHL solo pide nombre, email y teléfono. La profesión era un campo oculto que llenaba el quiz, así que en GHL no hay que tocar nada.
 - Para que la B reciba tráfico, hay que activar el split test en el funnel.
+
+**Thank you page:** `nfm-clase-paga/thankyou-registro-sin-popup.html`.
+- Clase del martes 22, con el título "Tu sistema para liderar 2027".
+- Grupo de WhatsApp: https://go.wha.link/ultima-clase-22-12-de-neurociencia
+- Bloque para pegar en GHL: `entregas-ghl/thx-22dic-bloque-ghl.html`.
+
+**Calendario:** `calendario-clase-22-dic.md` (link de Google Calendar) y `calendario-clase-22-dic.ics`.
+
+**Pendiente:** cargar el link de Zoom de esta clase en zoom-nfm.netlify.app.

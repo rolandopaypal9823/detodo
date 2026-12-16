@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Instituto de Productividad//Clase 22 dic//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:clase-22-dic-2026@nicolasfernandezmiranda.com
+DTSTAMP:20261216T120000Z
+DTSTART:20261222T220000Z
+DTEND:20261222T233000Z
+SUMMARY:Tu sistema para liderar 2027 · Última clase del año con Nico Fer
+ nández Miranda
+DESCRIPTION:Entrá a la clase acá: https://zoom-nfm.netlify.app/\n\nMartes
+  22 de diciembre · 19:00 hs (Argentina) · en vivo por Zoom.\nEntrá cinc
+ o minutos antes. Anotador a mano. Celular en otra habitación.\n\nGrupo de
+  WhatsApp (avisos y acceso): https://go.wha.link/ultima-clase-22-12-de-neu
+ rociencia
+LOCATION:https://zoom-nfm.netlify.app/
+URL:https://zoom-nfm.netlify.app/
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:La clase empieza en 30 minutos
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Mañana a esta hora: última clase del año con Nico
+END:VALARM
+END:VEVENT
+END:VCALENDAR
