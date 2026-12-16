@@ -24,7 +24,19 @@ En la creencia que buscamos instalar no aparece la palabra "productivo". Como di
 
 ---
 
-## 2. Fórmula del título
+## 2. Titular elegido para la landing (definido por Rolando, 16/12)
+
+> **H1 (grande):** Dejá de pagar el sobreprecio de ser “productivo” y construí un sistema basado en neurociencia.
+>
+> **Subtítulo:** Aprendé los 3 pilares para facturar más, que las cosas funcionen sin vos y tener tiempo libre, sin seguir pagándolo con estrés, ansiedad y tu salud.
+
+- El H1 lleva el dolor (sobreprecio) y la creencia del embudo: necesitás un **sistema**, no más métodos.
+- El subtítulo lleva el deseo y define qué es el sobreprecio. Así el lead frío lo entiende sin haber visto la clase.
+- Variantes de subtítulo para testear:
+  - Aprendé los 3 pilares para dejar de pagar con estrés, ansiedad y tu salud cada cosa que lográs.
+  - Aprendé los 3 pilares para dejar de vivir a puro estrés y ansiedad, y lograr más con menos desgaste.
+
+## 2b. Fórmula del título (para anuncios y variantes)
 
 **[Aprendé las 3 cosas que te enseña la neurociencia] + [para DESEO] + [sin seguir pagándolo con DOLOR]**
 
@@ -158,12 +170,13 @@ Organizados por ángulo. Cada uno lleva el titular de la sección 2 en la placa,
 ## 8. Hero de la landing
 
 - **Etiqueta:** CLASE EN VIVO Y GRATUITA · MARTES 22 DE DICIEMBRE · 19 H (ARG)
-- **H1:** Aprendé las 3 cosas que te enseña la neurociencia para facturar más y que las cosas funcionen sin vos, sin seguir pagándolo con estrés, ansiedad y tu salud.
-- **Sub:** Con Nicolás Fernández Miranda, director del Instituto de Productividad. Tres piezas basadas en evidencia, una para la mente, una para el cuerpo y una para tu forma de trabajar, para aplicar esta misma noche.
-- **Bullets:**
-  - Por qué estás pagando un sobreprecio para que te vaya bien, y por qué disciplina te sobra.
-  - Lo que hacés esta noche antes de dormir para que tu mente se apague.
-  - Lo que hacés mañana al despertar, y cómo diseñar el día para que lo importante salga primero.
+- **H1:** Dejá de pagar el sobreprecio de ser “productivo” y construí un sistema basado en neurociencia.
+- **Sub:** Aprendé los 3 pilares para facturar más, que las cosas funcionen sin vos y tener tiempo libre, sin seguir pagándolo con estrés, ansiedad y tu salud.
+- **Línea de autoridad:** Clase en vivo con Nicolás Fernández Miranda, director del Instituto de Productividad.
+- **Bullets (los 3 pilares):**
+  - **Mente.** Lo que hacés esta noche antes de dormir para que tu mente se apague.
+  - **Cuerpo.** Lo que hacés mañana al despertar para tener energía sin vivir a café.
+  - **Método.** Cómo diseñar tu día para que lo importante salga en una hora y no en dos días.
 - **CTA:** Quiero mi lugar en la clase
 - **Microcopy:** Gratis · En vivo por Zoom · Te mandamos el link por WhatsApp
 
