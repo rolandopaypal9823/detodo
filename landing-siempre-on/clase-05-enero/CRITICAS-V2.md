@@ -24,6 +24,7 @@ Archivo: `index-popup-v2-critica.html` (sale de la variante A de la V1). Bloque 
 | 8 | 8,5 | Pasada de escritura humana. Se saca una antítesis disfrazada en el recuadro de testimonios. Cristian sin ambigüedad. "Sueño… un sueño" corregido. "Recuperación medible" pasa a "Recuperación". La escena 3 queda más corta. |
 | 9 | 8,5 | El crítico revisó sus propios cambios. **Subtítulo revertido al A de Rolando.** "Lideran un equipo" pasa a "tienen gente a cargo", para no dejar afuera a quien tiene pocas personas. El primer ítem de "Para quién" usa el lenguaje de la pregunta 2. Credencial corta ("máster en neurociencia"). |
 | 10 | 9 | Sin cambios. Resumen y plan de medición, abajo. |
+| Ajuste de Rolando | – | **El título respira:** la segunda frase, en naranja, va en su propia línea, con más interlineado y más aire abajo. **Subtítulo corto:** "Aprendé los 3 pilares de la neurociencia aplicada para crecer sin que todo dependa de vos." Se sacan palabras con género en la escalera ("agotado", "cansado", "tranquilo"). |
 
 ## Qué cambió de la V1 a la V2
 

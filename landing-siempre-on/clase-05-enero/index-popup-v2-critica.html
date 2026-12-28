@@ -116,8 +116,8 @@ html, body{ margin:0; padding:0; background:#081F33; }
   background:rgba(8,31,51,0.55); border:1px solid rgba(255,255,255,0.18); padding:8px 16px; border-radius:50px; margin-bottom:18px; backdrop-filter:blur(6px); -webkit-backdrop-filter:blur(6px); animation:nfm-fu .6s var(--nfm-ease) both; }
 .nfm-hero__tag .nfm-dot{ width:7px; height:7px; flex:none; }
 .nfm-hero__tag{ line-height:1.4; text-align:center; text-wrap:balance; max-width:100%; }
-.nfm-hero__title{ font-family:var(--nfm-font-h); font-size:clamp(1.9rem,4.4vw,3.2rem); font-weight:700; color:#fff; line-height:1.06; letter-spacing:-0.03em; margin:0 auto 18px !important; text-wrap:balance; text-shadow:0 2px 24px rgba(0,0,0,0.5); text-align:center !important; animation:nfm-fu .6s .1s var(--nfm-ease) both; }
-.nfm-hero__title em{ color:var(--nfm-orange); font-style:normal; }
+.nfm-hero__title{ font-family:var(--nfm-font-h); font-size:clamp(1.9rem,4.4vw,3.2rem); font-weight:700; color:#fff; line-height:1.16; letter-spacing:-0.02em; margin:0 auto 26px !important; text-wrap:balance; text-shadow:0 2px 24px rgba(0,0,0,0.5); text-align:center !important; animation:nfm-fu .6s .1s var(--nfm-ease) both; }
+.nfm-hero__title em{ color:var(--nfm-orange); font-style:normal; display:block; margin-top:0.3em; }
 /* el nombre del evento: segunda lectura, en blanco, con una barrita naranja arriba */
 .nfm-hero__event{ font-family:var(--nfm-font-h); font-size:clamp(1.2rem,2.3vw,1.7rem); font-weight:700; color:#fff; line-height:1.2; letter-spacing:-0.01em; margin:0 auto 12px !important; text-align:center !important; text-wrap:balance; text-shadow:0 2px 18px rgba(0,0,0,0.45); animation:nfm-fu .6s .14s var(--nfm-ease) both; }
 .nfm-hero__event::before{ content:""; display:block; width:44px; height:3px; border-radius:2px; background:var(--nfm-orange); margin:0 auto 12px; }
@@ -425,7 +425,7 @@ html.nfm-modal-open, html.nfm-modal-open body{ overflow:hidden !important; }
     <div class="nfm-hero__inner">
       <span class="nfm-hero__tag"><span class="nfm-dot"></span> Clase gratis · para quienes tienen gente a cargo</span>
       <h1 class="nfm-hero__title">Cada año pagás el sobreprecio de ser productivo. <em>Este 2027 armá tu sistema de neurociencia.</em></h1>
-      <p class="nfm-hero__sub">En 2026 volviste a pagar tu crecimiento con ansiedad, estrés y salud mental. Aprendé los 3 pilares de la neurociencia aplicada para crecer sin que todo dependa de vos.</p>
+      <p class="nfm-hero__sub">Aprendé los 3 pilares de la neurociencia aplicada para crecer sin que todo dependa de vos.</p>
       <p class="nfm-hero__event">Tu sistema para liderar 2027</p>
       <p class="nfm-hero__with">con Nico Fernández Miranda, máster en neurociencia</p>
       <p class="nfm-hero__pill"><span data-nfm-fecha="pill">Mar 5 ene · 19:00 hs (Arg) · Zoom</span><span class="nfm-hero__local" data-nfm-local hidden></span></p>
@@ -514,12 +514,12 @@ html.nfm-modal-open, html.nfm-modal-open body{ overflow:hidden !important; }
         <div class="nfm-lad__rung"><div class="nfm-lad__card">
           <div class="nfm-lad__ico" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="2.5" y="7" width="17" height="10" rx="2.5"/><path d="M19.5 10.5h1.5a1 1 0 0 1 1 1v1a1 1 0 0 1-1 1h-1.5"/><path d="M12 8.5l-2.5 4h4L11 16"/></svg></div>
           <div class="nfm-lad__txt"><h3>Cuidar tu bienestar físico</h3>
-            <ul class="nfm-lad__list"><li><b>Luz y ritmo circadiano:</b> qué hacer a la mañana y qué a la noche</li><li><b>Sueño profundo:</b> cómo dormir de forma que te repare, sin despertarte cansado ni a las 3 pensando en el negocio</li><li><b>Recuperación:</b> por qué las vacaciones o el fin de semana no logran reponerte</li></ul></div>
+            <ul class="nfm-lad__list"><li><b>Luz y ritmo circadiano:</b> qué hacer a la mañana y qué a la noche</li><li><b>Sueño profundo:</b> cómo dormir de forma que te repare y no te despiertes a las 3 pensando en el negocio</li><li><b>Recuperación:</b> por qué las vacaciones o el fin de semana no logran reponerte</li></ul></div>
         </div></div>
         <div class="nfm-lad__rung"><div class="nfm-lad__card">
           <div class="nfm-lad__ico" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="6" cy="5.5" r="2.2"/><circle cx="18" cy="5.5" r="2.2"/><circle cx="12" cy="18.5" r="2.2"/><path d="M6 7.7v1.8a4 4 0 0 0 4 4h4a4 4 0 0 0 4-4V7.7M12 13.5v2.8"/></svg></div>
           <div class="nfm-lad__txt"><h3>Cuidar tu bienestar mental</h3>
-            <ul class="nfm-lad__list"><li><b>Funciones ejecutivas:</b> cómo no sobrecargar tu memoria de trabajo, tu control inhibitorio y tu flexibilidad cognitiva, para seguir decidiendo bien todo el día</li><li><b>Multitasking:</b> por qué saltar de una tarea a otra te deja agotado a media tarde</li><li><b>Descarga mental:</b> cómo sacarte los pendientes de la mente para irte a dormir tranquilo y saber qué priorizar</li></ul></div>
+            <ul class="nfm-lad__list"><li><b>Funciones ejecutivas:</b> cómo no sobrecargar tu memoria de trabajo, tu control inhibitorio y tu flexibilidad cognitiva, para seguir decidiendo bien todo el día</li><li><b>Multitasking:</b> por qué saltar de una tarea a otra te agota a media tarde</li><li><b>Descarga mental:</b> cómo sacarte los pendientes de la mente para irte a dormir con la mente tranquila y saber qué priorizar</li></ul></div>
         </div></div>
       </div>
     </div>
