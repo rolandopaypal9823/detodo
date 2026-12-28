@@ -6,6 +6,7 @@
 |---|---|
 | `index-popup.html` | Variante A. `UTM_CLASE: 'clase-ene05-a'`. |
 | `index-popup-b.html` | Variante B. `UTM_CLASE: 'clase-ene05-b'`. |
+| `index-popup-v2-critica.html` | **V2**: la A después de 10 rondas de crítica. `UTM_CLASE: 'clase-ene05-a2'`. Detalle en `CRITICAS-V2.md`. |
 
 **Qué cambió respecto del 22/12:**
 - Fecha: `FECHA: '2027-01-05'`. Los textos de fecha que trae el HTML de base dicen martes 5 de enero.
@@ -24,7 +25,8 @@
 
 **Bloques para GHL:**
 - `entregas-ghl/landing-05ene-bloque-ghl.html` (A);
-- `entregas-ghl/landing-05ene-B-bloque-ghl.html` (B).
+- `entregas-ghl/landing-05ene-B-bloque-ghl.html` (B);
+- `entregas-ghl/landing-05ene-V2-bloque-ghl.html` (V2).
 
 **Ojo en GHL:**
 - **Redirección del form de la etapa C:** el form "FORM etapa c" (`w6wTjXjcIScDip8GuVBr`) tiene que redirigir a la misma thank you. Si no, la C no ve el link de low ticket. Para no depender del navegador, se puede poner la URL de la thank you con `?etapa=C` al final.

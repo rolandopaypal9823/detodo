@@ -1,0 +1,49 @@
+# V2 de la landing del 5/1: 10 rondas de crítica
+
+Un crítico lateral leyó la landing entera en cada ronda. Propuso cambios con el texto exacto; yo los apliqué (o no) y le volví a pasar la página. El crítico trabajó con el informe del perfil del comprador (`reportes/perfil-comprador-nov-dic-2026.md`) y el núcleo de comunicación del 22/12.
+
+Archivo: `index-popup-v2-critica.html` (sale de la variante A de la V1). Bloque para GHL: `entregas-ghl/landing-05ene-V2-bloque-ghl.html`. UTM propio: `clase-ene05-a2`, para separarla de la V1 en GHL.
+
+**Reglas fijas:**
+- no se tocan las preguntas del quiz, el JS ni los forms;
+- mente o cerebro, nunca cabeza;
+- sin la antítesis "no es X, es Y";
+- sin plata del lector;
+- sin el cómo del método;
+- sin datos inventados.
+
+| Ronda | Nota | Qué se cambió |
+|---|---|---|
+| 1 | 6 | Subtítulo con "todo pasó por vos" (revertido en la 9). "Para quién": se suman estudio y clínica, se agrega "Tu equipo te consulta todo" y "Este año" pasa a "En 2026". Delegación en lenguaje llano. El popup dice "dos preguntas", no "una". El h2 de Nico pasa a "Todo pasaba por él. Hoy lidera un equipo de más de 40 personas." |
+| 2 | 7 | Testimonios: Germán sin "números que no cerraban", y Cristian y Celi sin dos puntos de remate. El CTA final califica ("para quienes tienen personas a cargo"). Multitasking sin "costo invisible" ni "blindarte". |
+| 3 | 7,5 | Aviso de 20 segundos con el dolor ("Si en 2026 todo pasó por vos…"). Se unen dos ítems repetidos de funciones ejecutivas. IA y descarga mental en lenguaje llano ("irte a dormir tranquilo"). El h2 de la escalera nombra "los 3 pilares". El popup dice "Esta clase es para vos", no "Este evento". |
+| 4 | 8 | Etiqueta del hero: "Clase gratis · para quienes…". La escalera pasa antes de Nico. Botón fijo: "Reservá tu lugar gratis". No apliqué el recorte del subtítulo, porque Rolando pidió "Aprendé los 3 pilares de la neurociencia aplicada". |
+| 5 | 8 | Fondos alternados, para que "Para quién" y la escalera no se peguen. h2 de testimonios: "Dueños y líderes de equipo que dejaron de pagar el sobreprecio". h2 de "Para quién": "Pensada para quien tiene gente a cargo". |
+| 6 | 8 | Lectura del escéptico. Credencial al lado del nombre en el hero. Eyebrow "Nico, fundador del Instituto de Productividad". "Casos reales, en video". "~45" pasa a "unas 45". |
+| 7 | 8,5 | Popup: la alerta muestra la fecha en vez del filtro (antes contradecía a la C y a quien no tiene equipo). Aviso con "Clase gratis". Título del popup: "Reservá tu lugar gratis". Comentarios de la etapa C actualizados. |
+| 8 | 8,5 | Pasada de escritura humana. Se saca una antítesis disfrazada en el recuadro de testimonios. Cristian sin ambigüedad. "Sueño… un sueño" corregido. "Recuperación medible" pasa a "Recuperación". La escena 3 queda más corta. |
+| 9 | 8,5 | El crítico revisó sus propios cambios. **Subtítulo revertido al A de Rolando.** "Lideran un equipo" pasa a "tienen gente a cargo", para no dejar afuera a quien tiene pocas personas. El primer ítem de "Para quién" usa el lenguaje de la pregunta 2. Credencial corta ("máster en neurociencia"). |
+| 10 | 9 | Sin cambios. Resumen y plan de medición, abajo. |
+
+## Qué cambió de la V1 a la V2
+
+1. Título y subtítulo A, estructura y quiz: todo igual. Cambia lo que está alrededor.
+2. **Califica antes y en más lugares:** en la etiqueta del hero, en el h2 de "Para quién", en sus ítems, en el CTA final y en el aviso.
+3. **Menos fricción:** "gratis" aparece en el botón fijo, en el popup y en el aviso. El popup ya no promete una pregunta cuando son dos. En celular, los 3 pilares aparecen antes de la historia de Nico.
+4. **Más confianza para el que paga al contado, sin inventar nada:** máster en neurociencia en el hero, fundador del Instituto, casos reales en video.
+5. **Escritura más humana:** sin antítesis, sin léxico inflado, sin la fecha que se leía mal.
+
+## Cómo medir si la V2 le gana a la V1
+
+- **Principal:** registros con equipo cada 100 visitas, es decir etapa A o B con nivel alto. Sale de `edicion` = `clase-ene05-a` (V1) contra `clase-ene05-a2` (V2), y de las visitas de cada página en GHL.
+- **Control:**
+  - registro total cada 100 visitas;
+  - porcentaje de etapa C sobre registros (tiene que bajar o quedar igual);
+  - agendas sobre registros A/B a D+7;
+  - cash por registro A/B.
+- **Cómo:** mismo anuncio, mismo público y 50/50 en el mismo período.
+- **Muestra:** para ver una mejora de 10% a 12% en registro A/B hacen falta unas 3.800 visitas por versión. Si no se llega antes del 5/1, tomarlo como tendencia y repetir en la clase siguiente.
+
+## Pregunta abierta para Rolando
+
+La cinta de logos dice "Su trabajo fue destacado en" y mezcla medios (CNN, Infobae, TED) con empresas y una universidad (YPF, Samsung, Ternium, Yale). Si Nico dio charlas o trabajó con esas empresas, conviene que la etiqueta lo diga, por ejemplo "En medios y en empresas como…".
