@@ -25,6 +25,7 @@ Archivo: `index-popup-v2-critica.html` (sale de la variante A de la V1). Bloque 
 | 9 | 8,5 | El crítico revisó sus propios cambios. **Subtítulo revertido al A de Rolando.** "Lideran un equipo" pasa a "tienen gente a cargo", para no dejar afuera a quien tiene pocas personas. El primer ítem de "Para quién" usa el lenguaje de la pregunta 2. Credencial corta ("máster en neurociencia"). |
 | 10 | 9 | Sin cambios. Resumen y plan de medición, abajo. |
 | Ajuste de Rolando | – | **El título respira:** la segunda frase, en naranja, va en su propia línea, con más interlineado y más aire abajo. **Subtítulo corto:** "Aprendé los 3 pilares de la neurociencia aplicada para crecer sin que todo dependa de vos." Se sacan palabras con género en la escalera ("agotado", "cansado", "tranquilo"). |
+| Título del documento «Clase enero 2027: análisis y estructura nueva» | – | **Título:** «Diseñá tu 2027 con neurociencia», más grande y en dos líneas (la segunda, en naranja). **Bajada:** «Sin sobrecargarte y sin que todo dependa de vos.». La frase del sobreprecio pasa al primer bloque, debajo de «Pensada para quien tiene gente a cargo»: «Cada año pagás el sobreprecio de ser productivo. En 2026 volviste a pagar tu crecimiento con ansiedad, estrés y salud mental.». En celular el botón del hero ahora entra arriba del pliegue. |
 
 ## Qué cambió de la V1 a la V2
 
