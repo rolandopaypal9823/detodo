@@ -50,3 +50,36 @@ Archivo: `index-popup-v2-critica.html` (sale de la variante A de la V1). Bloque 
 ## Pregunta abierta para Rolando
 
 La cinta de logos dice "Su trabajo fue destacado en" y mezcla medios (CNN, Infobae, TED) con empresas y una universidad (YPF, Samsung, Ternium, Yale). Si Nico dio charlas o trabajó con esas empresas, conviene que la etiqueta lo diga, por ejemplo "En medios y en empresas como…".
+
+## Dos vueltas más con el método del «primer borrador»
+
+Es el método de Alex Albert (Anthropic), en la versión de Simón Ortiz: lo hecho se toma como primer borrador. Un chat nuevo, que no lo hizo, lo mira en capturas como un experto exigente y dice qué es lo más flojo, de lo peor a lo menos grave. El primero aplica las notas que tienen sentido, discute las que no, y hace otra pasada. Para una página: dos vueltas como máximo.
+
+En las 10 rondas de arriba el crítico era siempre el mismo y leía el código. Acá fueron dos críticos nuevos, uno por vuelta, que miraron capturas de celular, de escritorio y del popup.
+
+**Vuelta 1. Lo aplicado:**
+- La firma de Nico pasó a blanco, para que no compita con el título naranja.
+- Debajo del botón del hero: «Gratis · 90 minutos en vivo por Zoom · Salís con tu semana armada». Lo de la semana armada sale del documento de estructura: «quien asiste se lleva tres herramientas y la semana armada».
+- La franja del popup ahora usa un ícono de calendario en azul. Antes era un triángulo amarillo de alerta, que se leía como error.
+- La barra fija se esconde cuando aparece el botón del cierre.
+
+**Vuelta 2. Lo aplicado:**
+- La fecha de la píldora pasó de «Mar 5 ene», que se podía leer como marzo, a «Martes 5 de enero».
+- En los pilares se sacó la jerga «memoria de trabajo, control inhibitorio y flexibilidad cognitiva».
+- Antes del botón de los pilares: «Al terminar la clase, tenés tu primera semana de 2027 armada.». El botón pasó a decir «QUIERO MI LUGAR», como los otros.
+- Los textos de los testimonios ya no van en cursiva, porque eran descripciones y no citas.
+- En celular, la historia de Nico va en vertical, con las cinco escenas a la vista y sin carrusel.
+
+**Lo que no apliqué y por qué:**
+- **«Los videos de los testimonios están vacíos»** (lo dijeron los dos críticos). Es un artefacto de las capturas: las capturas de página entera no muestran los iframes de YouTube. En pantalla se ven con la miniatura y el play. Conviene confirmarlo en GHL, abriendo la página desde el navegador de Instagram.
+- **«La barra fija tapa los logos»** (los dos). También es un artefacto: la barra aparece recién después de los 700 px de scroll.
+- **Cambiar las preguntas del popup y que avance solo.** Las preguntas son fijas y el flujo no se toca.
+- **Sacar «sobreprecio» y reescribir el dolor con «cabeza».** El sobreprecio es el enemigo que define el documento de estructura y está explicado con la frase de Rolando. Además «cabeza» rompe la marca.
+- **«Ninguno dejó su negocio para estar mejor. Cambiaron cómo lo llevan.»** Es la antítesis «no X, sino Y».
+- **Apellidos, ciudades y cantidad de empleados en los testimonios, y «para líderes» en la etiqueta.** Serían datos inventados, y la etiqueta ya se había abierto a «gente a cargo» a propósito.
+
+**Lo que quedó flojo y no pude revisar:**
+- La foto del hero en celular: las letras rojas de TEDx quedan detrás del título.
+- Andrés figura como «lidera una comunidad del agro», que no deja claro si tiene gente a cargo.
+- La franja de logos mezcla medios con empresas (pregunta abierta, arriba).
+- No probé la página dentro de GHL ni en el navegador de Instagram.
