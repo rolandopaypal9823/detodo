@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Instituto de Productividad//Clase 5 ene//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:clase-05-ene-2027@nicolasfernandezmiranda.com
+DTSTAMP:20261228T120000Z
+DTSTART:20270105T220000Z
+DTEND:20270105T233000Z
+SUMMARY:Tu sistema para liderar 2027 · Primera clase del año con Nico Fer
+ nández Miranda
+DESCRIPTION:Entrá a la clase acá: https://zoom-nfm.netlify.app/\n\nMartes
+  5 de enero · 19:00 hs (Argentina) · en vivo por Zoom.\nEntrá cinco min
+ utos antes. Anotador a mano. Celular en otra habitación.\n\nGrupo de What
+ sApp (avisos y acceso): https://go.wha.link/clase-05-01-ht
+LOCATION:https://zoom-nfm.netlify.app/
+URL:https://zoom-nfm.netlify.app/
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:La clase empieza en 30 minutos
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Mañana a esta hora: primera clase del año con Nico
+END:VALARM
+END:VEVENT
+END:VCALENDAR
