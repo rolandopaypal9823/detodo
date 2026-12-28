@@ -26,6 +26,7 @@ Archivo: `index-popup-v2-critica.html` (sale de la variante A de la V1). Bloque 
 | 10 | 9 | Sin cambios. Resumen y plan de medición, abajo. |
 | Ajuste de Rolando | – | **El título respira:** la segunda frase, en naranja, va en su propia línea, con más interlineado y más aire abajo. **Subtítulo corto:** "Aprendé los 3 pilares de la neurociencia aplicada para crecer sin que todo dependa de vos." Se sacan palabras con género en la escalera ("agotado", "cansado", "tranquilo"). |
 | Título del documento «Clase enero 2027: análisis y estructura nueva» | – | **Título:** «Diseñá tu 2027 con neurociencia», más grande y en dos líneas (la segunda, en naranja). **Bajada:** «Sin sobrecargarte y sin que todo dependa de vos.». La frase del sobreprecio pasa al primer bloque, debajo de «Pensada para quien tiene gente a cargo»: «Cada año pagás el sobreprecio de ser productivo. En 2026 volviste a pagar tu crecimiento con ansiedad, estrés y salud mental.». En celular el botón del hero ahora entra arriba del pliegue. |
+| Pedido de Rolando | – | Sale del hero la línea «Tu sistema para liderar 2027» (con la rayita naranja de arriba). |
 
 ## Qué cambió de la V1 a la V2
 
