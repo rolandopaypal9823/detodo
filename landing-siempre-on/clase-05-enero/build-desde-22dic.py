@@ -40,6 +40,7 @@ COMUNES = [
     ('>martes 22<', '>martes 5<', 1),
     ('Martes 22 de diciembre', 'Martes 5 de enero', 2),
     ('no pagues el precio de este año.', 'no pagues el precio de 2026.', 1),
+    ('Este año lo sostuviste', 'En 2026 lo sostuviste', 1),
     ("FECHA: '2026-12-22',                       // martes 22 de diciembre",
      "FECHA: '2027-01-05',                       // martes 5 de enero", 1),
     ('nfm_aviso_22dic', 'nfm_aviso_05ene', None),

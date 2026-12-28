@@ -12,7 +12,7 @@
 - UTMs: `clase-ene05-a` y `clase-ene05-b`.
 - Clave del aviso de entrada: `nfm_aviso_05ene`, para que vuelva a aparecer a quien lo vio el 22/12.
 - "Última clase del año" pasa a "primera clase del año" en el título de la pestaña, la etiqueta, la cuenta regresiva, el botón fijo, el aviso y el quiz. El 5/1 ya no es la última.
-- Cierre: "para que en 2027 no pagues el precio de este año" pasa a "de 2026", porque el 5/1 "este año" ya es 2027.
+- Cierre y "Para quién": "no pagues el precio de este año" pasa a "de 2026", y "Este año lo sostuviste" pasa a "En 2026 lo sostuviste", porque el 5/1 "este año" ya es 2027.
 - **Título de la B:** "Diseñá tu sistema de neurociencia antes de empezar 2027" pasa a "en la primera semana de 2027", porque 2027 ya empezó.
 - Nada más: el resto del copy, el quiz (etapa y equipo palabra por palabra) y los forms quedan igual.
 
