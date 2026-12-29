@@ -4,7 +4,7 @@
 
 **Idea central:** desde afuera te iba bien, y por dentro lo estabas pagando con tu salud. Ese es el sobreprecio de ser productivo. El carrusel arranca en el dolor, retrocede para contar cómo llegaste ahí, muestra el giro y termina en quién sos hoy y para qué compartís todo esto.
 
-**Arco:** dolor → contradicción → pregunta → retroceso → precio → quiebre → giro → qué cambiaste → hoy → misión.
+**Arco:** dolor → contradicción → pregunta → retroceso → precio → quiebre → giro → qué cambiaste → resultados (afuera y adentro) → hoy → misión.
 
 **Pensado para España:**
 - Uso «caramelos» en vez de «pochoclos».
@@ -12,11 +12,11 @@
 - No hay modismos que allá no se entiendan.
 - Se mantiene el voseo, porque es tu voz.
 
-**Formato:** 10 slides de 1080 × 1350 (4:5), con la misma estética de la sección «Conocé su historia» de la landing:
+**Formato:** 11 slides de 1080 × 1350 (4:5), con la misma estética de la sección «Conocé su historia» de la landing:
 - fondo claro y pill naranja arriba;
 - título en Space Grotesk azul marino;
 - tarjetas con foto redondeada y kicker naranja;
-- tres slides oscuras (3, 7 y 10) para los momentos de mayor peso.
+- tres slides oscuras (3, 7 y 11) para los momentos de mayor peso.
 
 El nombre de cada slide es interno (dice qué tiene que lograr) y no va en la imagen.
 
@@ -102,22 +102,35 @@ El nombre de cada slide es interno (dice qué tiene que lograr) y no va en la im
   1. Prioricé lo importante
   2. Aprendí a delegar y dejé de estar en todo
   3. Entendí qué le hace bien a mi cerebro, en el día a día, para rendir mejor
-- **Cierre:** Y volví a crecer, sin pagarlo con mi salud.
+- **Cierre:** Y empezaron a llegar los resultados.
 
-## 09 · Hoy: la prueba
-**Propósito:** autoridad. Que quien llegó desde el podcast vea que lo que contás funciona y a escala.
+## 09 · Los resultados: logros lógicos y emocionales
+**Propósito:** mostrar qué conllevó aplicar la neurociencia, en espejo con la slide 2. Afuera están los logros lógicos (crecimiento, autoridad). Adentro están los emocionales, que son los deseos que la persona no dice en voz alta: dormir bien, tener energía, disfrutar. Es la respuesta directa a «por dentro, otra historia».
+
+- **Pill:** Los resultados
+- **Título:** Crecí más que antes. **Y esta vez, sin pagarlo con mi salud.**
+- **Afuera:**
+  - Seguí creciendo
+  - Escribí *Hackea tu cerebro*, un bestseller
+  - Di dos charlas TEDx
+- **Adentro:**
+  - Duermo bien
+  - Volví a hacer deporte
+  - Viajo con mi novia y lo disfruto (cierra el círculo con París)
+- **De dónde sale:** el feedback del Loom de Rolo (mostrar logros externos y logros internos). **Nico: la columna «Adentro» la tenés que confirmar o cambiar por lo tuyo real.** Si dejaste las pastillas de la migraña, el clonazepam o bajaste los 15 kilos, eso pega más fuerte porque responde punto por punto a la slide 2.
+
+## 10 · Hoy: a qué me dedico
+**Propósito:** pasar de la historia a lo que hacés hoy, que es lo que más le interesa a quien llega desde el podcast.
 
 - **Pill:** Hoy, a los 35
 - **Tarjeta:** Instituto de Productividad · Lidero un equipo de más de 40 personas
 - **Datos:**
-  - **+400** profesionales aprendieron neurociencia aplicada a la productividad
+  - **+400 profesionales** aprendieron neurociencia aplicada a la productividad y lograron sus objetivos sin pagar el sobreprecio
   - **Fundé** el Instituto de Productividad
-  - **Bestseller:** escribí *Hackea tu cerebro*
-  - **2 TEDx** y conferencias
+  - **Conferencias** y todo lo documento en redes
 - **Foto:** la del Instituto (última escena de la landing).
-- **Opcional:** foto de una charla TEDx (charlated.jpg) como alternativa.
 
-## 10 · La misión y el pedido
+## 11 · La misión y el pedido
 **Propósito:** convertir la visita en seguidor. Decir para qué existe tu cuenta y pedir el follow.
 
 - **Pill:** Mi misión
@@ -132,7 +145,7 @@ El nombre de cada slide es interno (dice qué tiene que lograr) y no va en la im
 
 > A los 28 me iba bien. Tenía mi estudio contable, clientes grandes y un doctorado en curso. Y tomaba pastillas para la migraña como si fueran caramelos.
 >
-> Si llegaste desde el podcast, esta es mi historia en 10 slides: cómo llegué a pagar mi crecimiento con mi salud, qué cambié y por qué hoy dedico mi trabajo a que vos no pagues ese precio.
+> Si llegaste desde el podcast, esta es mi historia en 11 slides: cómo llegué a pagar mi crecimiento con mi salud, qué cambié y por qué hoy dedico mi trabajo a que vos no pagues ese precio.
 >
 > Seguime para aprender neurociencia aplicada a la productividad.
 
@@ -141,9 +154,10 @@ El nombre de cada slide es interno (dice qué tiene que lograr) y no va en la im
 1. **Foto de la graduación o de la medalla de oro** para la slide 4.
 2. Que quiere contar en público **la caída de pelo y el clonazepam** (slide 2).
 3. **La edad del viaje a París**, si quiere sumarla en la slide 6.
-4. Si prefiere cerrar con «Seguime» o con una keyword para DM (por ejemplo, comentar una palabra para recibir un recurso).
+4. **Qué logros internos reales poner** en la slide 9 (dormir, deporte, viajes, migrañas, kilos).
+5. Si prefiere cerrar con «Seguime» o con una keyword para DM (por ejemplo, comentar una palabra para recibir un recurso).
 
 ## Archivos
 
-- `carrusel.html`: las 10 slides con su nombre interno, para ver y editar.
-- `slide-01.png` a `slide-10.png`: listas para subir, en 1080 × 1350.
+- `carrusel.html`: las 11 slides con su nombre interno, para ver y editar.
+- `slide-01.png` a `slide-11.png`: listas para subir, en 1080 × 1350.
