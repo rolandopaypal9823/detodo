@@ -51,6 +51,8 @@ Archivo: `index-popup-v2-critica.html` (sale de la variante A de la V1). Bloque 
 
 La cinta de logos dice "Su trabajo fue destacado en" y mezcla medios (CNN, Infobae, TED) con empresas y una universidad (YPF, Samsung, Ternium, Yale). Si Nico dio charlas o trabajó con esas empresas, conviene que la etiqueta lo diga, por ejemplo "En medios y en empresas como…".
 
+**Pedido de Rolando (29/12):** sale «para quienes tienen gente a cargo» de la etiqueta del hero (queda «Clase gratis en vivo»), del aviso de los 20 segundos y del cierre.
+
 ## Dos vueltas más con el método del «primer borrador»
 
 Es el método de Alex Albert (Anthropic), en la versión de Simón Ortiz: lo hecho se toma como primer borrador. Un chat nuevo, que no lo hizo, lo mira en capturas como un experto exigente y dice qué es lo más flojo, de lo peor a lo menos grave. El primero aplica las notas que tienen sentido, discute las que no, y hace otra pasada. Para una página: dos vueltas como máximo.
