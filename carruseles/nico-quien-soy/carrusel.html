@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Carrusel · Quién es Nico</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#0C3452; --navy-deep:#081F33; --navy-2:#143A5C; --orange:#FF6602;
+  --g50:#F4F6FA; --g100:#EDF1F7; --g200:#E2E8F0; --mute:#5A6B7E; --body:#2a3f54;
+  --fh:'Space Grotesk',sans-serif; --fb:'DM Sans',sans-serif;
+}
+*{ box-sizing:border-box; margin:0; padding:0; }
+body{ background:#d9dfe8; font-family:var(--fb); color:var(--navy); padding:40px 20px 80px; }
+.intro{ max-width:1080px; margin:0 auto 32px; }
+.intro h1{ font-family:var(--fh); font-size:28px; }
+.intro p{ color:var(--mute); margin-top:6px; }
+.wrap{ display:grid; grid-template-columns:repeat(auto-fill, minmax(440px, 1fr)); gap:36px; max-width:1500px; margin:0 auto; }
+.item{ display:flex; flex-direction:column; gap:10px; }
+.label{ font-family:var(--fh); font-weight:700; font-size:15px; letter-spacing:.04em; color:var(--navy); }
+.label span{ color:var(--orange); }
+.frame{ width:432px; height:540px; overflow:hidden; border-radius:14px; box-shadow:0 10px 30px rgba(8,31,51,.18); }
+.frame .slide{ transform:scale(.4); transform-origin:top left; }
+body.export{ padding:0; background:#fff; }
+body.export .intro, body.export .label{ display:none; }
+body.export .wrap{ display:block; }
+body.export .frame{ width:1080px; height:1350px; border-radius:0; box-shadow:none; }
+body.export .frame .slide{ transform:none; }
+
+/* ── SLIDE BASE (1080 × 1350, formato 4:5 de Instagram) ── */
+.slide{ position:relative; width:1080px; height:1350px; background:var(--g50); padding:84px 84px 110px; display:flex; flex-direction:column; overflow:hidden; }
+.slide.dark{ background:radial-gradient(120% 80% at 50% 0%, var(--navy-2), var(--navy-deep)); color:#fff; }
+.pill{ align-self:center; display:inline-block; border:2px solid rgba(255,102,2,.55); color:var(--orange); background:#fff; font-family:var(--fh); font-weight:700; font-size:24px; letter-spacing:.16em; text-transform:uppercase; padding:14px 34px; border-radius:999px; }
+.dark .pill{ background:transparent; }
+.title{ font-family:var(--fh); font-weight:700; color:var(--navy); font-size:76px; line-height:1.06; letter-spacing:-.02em; text-align:center; text-wrap:balance; }
+.dark .title{ color:#fff; }
+.title em{ font-style:normal; color:var(--orange); }
+.sub{ font-size:34px; line-height:1.4; color:var(--mute); text-align:center; text-wrap:balance; }
+.dark .sub{ color:rgba(255,255,255,.8); }
+.card{ background:#fff; border:1.5px solid var(--g200); border-radius:28px; overflow:hidden; box-shadow:0 18px 40px rgba(12,52,82,.08); }
+.card__img{ width:100%; height:560px; object-fit:cover; display:block; }
+.card__txt{ padding:30px 38px 36px; }
+.kicker{ font-family:var(--fh); font-weight:700; font-size:22px; letter-spacing:.16em; text-transform:uppercase; color:var(--orange); margin-bottom:10px; }
+.card__txt h3{ font-family:var(--fh); font-weight:700; font-size:40px; line-height:1.15; color:var(--navy); margin-bottom:10px; }
+.card__txt p{ font-size:30px; line-height:1.45; color:var(--body); }
+.foot{ position:absolute; left:84px; right:84px; bottom:44px; display:flex; justify-content:space-between; align-items:center; font-family:var(--fh); font-weight:600; font-size:24px; color:var(--mute); }
+.dark .foot{ color:rgba(255,255,255,.55); }
+.dots{ display:flex; gap:10px; }
+.dots i{ width:12px; height:12px; border-radius:6px; background:var(--g200); display:block; }
+.dark .dots i{ background:rgba(255,255,255,.22); }
+.dots i.on{ width:38px; background:var(--orange); }
+.swipe{ color:var(--orange); }
+.gap{ flex:1; }
+.mt{ margin-top:44px; } .mt-s{ margin-top:24px; }
+
+/* listas */
+.cols{ display:grid; grid-template-columns:1fr; gap:28px; }
+.box{ border-radius:28px; padding:38px 42px; }
+.box.light{ background:#fff; border:1.5px solid var(--g200); }
+.box.navy{ background:var(--navy); color:#fff; }
+.box h4{ font-family:var(--fh); font-size:30px; letter-spacing:.12em; text-transform:uppercase; margin-bottom:18px; color:var(--orange); }
+.box ul{ list-style:none; display:grid; gap:12px; }
+.box li{ font-size:33px; line-height:1.3; padding-left:44px; position:relative; }
+.box.light li{ color:var(--navy); }
+.box li::before{ content:""; position:absolute; left:0; top:11px; width:22px; height:22px; border-radius:50%; }
+.box.light li::before{ background:var(--orange); }
+.box.navy li::before{ border:3px solid var(--orange); }
+
+/* cifras */
+.stats{ display:grid; gap:22px; }
+.stat{ display:flex; align-items:center; gap:30px; background:#fff; border:1.5px solid var(--g200); border-radius:24px; padding:28px 36px; }
+.stat b{ font-family:var(--fh); font-weight:700; font-size:68px; color:var(--orange); min-width:230px; line-height:1; }
+.stat span{ font-size:31px; line-height:1.35; color:var(--body); }
+
+/* pasos */
+.steps{ display:grid; gap:22px; }
+.step{ display:flex; gap:28px; align-items:center; background:#fff; border:1.5px solid var(--g200); border-radius:24px; padding:30px 36px; }
+.step b{ flex:none; width:72px; height:72px; border-radius:50%; background:var(--orange); color:#fff; font-family:var(--fh); font-size:36px; display:flex; align-items:center; justify-content:center; }
+.step span{ font-size:33px; line-height:1.3; color:var(--navy); font-weight:500; }
+
+.mini{ display:grid; grid-template-columns:1fr 1fr; gap:20px; }
+.mini div{ background:#fff; border:1.5px solid var(--g200); border-radius:22px; padding:24px 26px; font-size:28px; line-height:1.3; color:var(--navy); }
+.mini b{ display:block; font-family:var(--fh); font-size:44px; color:var(--orange); line-height:1.05; margin-bottom:4px; }
+
+.cta{ align-self:center; background:var(--orange); color:#fff; font-family:var(--fh); font-weight:700; font-size:36px; padding:26px 64px; border-radius:999px; box-shadow:0 14px 36px rgba(255,102,2,.35); }
+.quote-mark{ font-family:var(--fh); font-size:180px; line-height:.6; color:var(--orange); text-align:center; height:90px; }
+</style>
+</head>
+<body>
+<div class="intro">
+  <h1>Carrusel «Quién es Nico» · para el tráfico de los podcasts de España</h1>
+  <p>10 slides de 1080 × 1350. El nombre de cada slide es interno: no va en la imagen.</p>
+</div>
+
+<div class="wrap">
+
+<!-- 1 -->
+<div class="item"><div class="label"><span>01</span> · Gancho: el dolor que identifica</div><div class="frame"><section class="slide">
+  <span class="pill">Este soy yo a los 28</span>
+  <div class="card mt"><img class="card__img" style="height:620px" src="https://nicolasfernandezmiranda.com/wp-content/uploads/2026/09/escena2-rotated.jpg" alt=""></div>
+  <h2 class="title mt">Tomaba pastillas para la migraña como si fueran <em>caramelos.</em></h2>
+  <p class="sub mt-s">Y desde afuera, me iba bien.</p>
+  <div class="foot"><div class="dots"><i class="on"></i><i></i><i></i><i></i><i></i></div><span class="swipe">Deslizá →</span></div>
+</section></div></div>
+
+<!-- 2 -->
+<div class="item"><div class="label"><span>02</span> · La contradicción: afuera y adentro</div><div class="frame"><section class="slide">
+  <span class="pill">A los 28</span>
+  <h2 class="title mt" style="font-size:66px">Desde afuera, todo bien. <em>Por dentro, otra historia.</em></h2>
+  <div class="cols mt">
+    <div class="box light"><h4>Afuera</h4><ul>
+      <li>Contador recibido con medalla de oro</li>
+      <li>Mi propio estudio contable</li>
+      <li>Empresas grandes como clientes</li>
+      <li>Posgrados afuera y un doctorado en curso</li>
+    </ul></div>
+    <div class="box navy"><h4>Adentro</h4><ul>
+      <li>Migraña crónica</li>
+      <li>15 kilos de más</li>
+      <li>Se me caía el pelo</li>
+      <li>Clonazepam para poder dormir</li>
+    </ul></div>
+  </div>
+  <div class="foot"><div class="dots"><i></i><i class="on"></i><i></i><i></i><i></i></div><span>2/10</span></div>
+</section></div></div>
+
+<!-- 3 -->
+<div class="item"><div class="label"><span>03</span> · La pregunta que lo cambia todo</div><div class="frame"><section class="slide dark">
+  <span class="pill">La pregunta</span>
+  <div class="gap"></div>
+  <div class="quote-mark">“</div>
+  <h2 class="title" style="font-size:88px">¿Para qué estudié tanto, si lo estaba pagando <em>con mi salud?</em></h2>
+  <p class="sub mt">Esa pregunta fue mi punto de partida.</p>
+  <div class="gap"></div>
+  <div class="foot"><div class="dots"><i></i><i></i><i class="on"></i><i></i><i></i></div><span>3/10</span></div>
+</section></div></div>
+
+<!-- 4 -->
+<div class="item"><div class="label"><span>04</span> · El retroceso: cómo llegué hasta ahí</div><div class="frame"><section class="slide">
+  <span class="pill">¿Cómo llegué hasta ahí?</span>
+  <h2 class="title mt" style="font-size:68px">A los 23 me recibí con <em>medalla de oro.</em></h2>
+  <div class="card mt">
+    <img class="card__img" style="height:520px" src="https://nicolasfernandezmiranda.com/wp-content/uploads/2026/09/escena1estudiocontable-scaled.jpg" alt="">
+    <div class="card__txt"><div class="kicker">Antes · el estudio</div><h3>Armé mi propio estudio contable</h3><p>En pocos años asesoraba a empresas grandes. Crecía rápido.</p></div>
+  </div>
+  <div class="foot"><div class="dots"><i></i><i></i><i></i><i class="on"></i><i></i></div><span>4/10</span></div>
+</section></div></div>
+
+<!-- 5 -->
+<div class="item"><div class="label"><span>05</span> · El precio de hacerlo todo solo</div><div class="frame"><section class="slide">
+  <span class="pill">El precio que pagaba</span>
+  <div class="gap"></div>
+  <h2 class="title">Todo pasaba <em>por mí.</em></h2>
+  <div class="stats mt">
+    <div class="stat"><b>14 h</b><span>de trabajo por día, todos los días</span></div>
+    <div class="stat"><b>3:00</b><span>de la mañana: me levantaba a recibir el camión de mozzarella de mi pizzería</span></div>
+    <div class="stat"><b>15 kg</b><span>de más, migraña crónica y clonazepam para dormir</span></div>
+  </div>
+  <p class="sub mt">Envidiaba a quien bajaba la persiana a las seis.</p>
+  <div class="gap"></div>
+  <div class="foot"><div class="dots"><i></i><i></i><i></i><i></i><i class="on"></i></div><span>5/10</span></div>
+</section></div></div>
+
+<!-- 6 -->
+<div class="item"><div class="label"><span>06</span> · El quiebre</div><div class="frame"><section class="slide">
+  <span class="pill">El quiebre</span>
+  <div class="card mt">
+    <img class="card__img" style="height:640px" src="https://nicolasfernandezmiranda.com/wp-content/uploads/2026/09/enparis.jpeg" alt="">
+    <div class="card__txt"><div class="kicker">París</div><h3>El viaje que no pude disfrutar</h3><p>Me pagué el viaje a Europa que venía postergando. Llegué a París y no me sentí bien.</p></div>
+  </div>
+  <div class="foot"><div class="dots"><i class="on"></i><i></i><i></i><i></i><i></i></div><span>6/10</span></div>
+</section></div></div>
+
+<!-- 7 -->
+<div class="item"><div class="label"><span>07</span> · El giro</div><div class="frame"><section class="slide dark">
+  <span class="pill">El giro</span>
+  <div class="gap"></div>
+  <h2 class="title" style="font-size:80px">Tenía un máster en neurociencia y <em>no aplicaba nada</em> de lo que sabía.</h2>
+  <p class="sub mt">Ahí empecé a tomármelo en serio.</p>
+  <div class="gap"></div>
+  <div class="foot"><div class="dots"><i></i><i class="on"></i><i></i><i></i><i></i></div><span>7/10</span></div>
+</section></div></div>
+
+<!-- 8 -->
+<div class="item"><div class="label"><span>08</span> · Lo que cambié</div><div class="frame"><section class="slide">
+  <span class="pill">Lo que cambié</span>
+  <h2 class="title mt" style="font-size:66px">Empecé a usar la neurociencia <em>en mi propia rutina.</em></h2>
+  <div class="steps mt">
+    <div class="step"><b>1</b><span>Prioricé lo importante</span></div>
+    <div class="step"><b>2</b><span>Aprendí a delegar y dejé de estar en todo</span></div>
+    <div class="step"><b>3</b><span>Entendí qué le hace bien a mi cerebro, en el día a día, para rendir mejor</span></div>
+  </div>
+  <p class="sub mt">Y volví a crecer, sin pagarlo con mi salud.</p>
+  <div class="foot"><div class="dots"><i></i><i></i><i class="on"></i><i></i><i></i></div><span>8/10</span></div>
+</section></div></div>
+
+<!-- 9 -->
+<div class="item"><div class="label"><span>09</span> · Hoy: la prueba</div><div class="frame"><section class="slide">
+  <span class="pill">Hoy, a los 35</span>
+  <div class="card mt-s">
+    <img class="card__img" style="height:430px" src="https://nicolasfernandezmiranda.com/wp-content/uploads/2026/09/ultimaescenainstituto.jpeg" alt="">
+    <div class="card__txt" style="padding-bottom:28px"><div class="kicker">Instituto de Productividad</div><h3>Lidero un equipo de más de 40 personas</h3></div>
+  </div>
+  <div class="mini mt-s">
+    <div><b>+400</b>profesionales aprendieron neurociencia aplicada a la productividad</div>
+    <div><b>Fundé</b>el Instituto de Productividad</div>
+    <div><b>Bestseller</b>Escribí <i>Hackea tu cerebro</i></div>
+    <div><b>2 TEDx</b>y conferencias</div>
+  </div>
+  <div class="foot"><div class="dots"><i></i><i></i><i></i><i class="on"></i><i></i></div><span>9/10</span></div>
+</section></div></div>
+
+<!-- 10 -->
+<div class="item"><div class="label"><span>10</span> · La misión y el pedido</div><div class="frame"><section class="slide dark">
+  <span class="pill">Mi misión</span>
+  <div class="gap"></div>
+  <h2 class="title" style="font-size:80px">Que dejes de pagar el <em>sobreprecio de ser productivo.</em></h2>
+  <p class="sub mt">Todo lo que aprendí lo comparto acá, para que logres tus objetivos sin pagarlos con tu salud.</p>
+  <div class="gap"></div>
+  <span class="cta">Seguime</span>
+  <p class="sub mt-s" style="font-size:28px">Guardalo para cuando lo necesites.</p>
+  <div class="foot"><div class="dots"><i></i><i></i><i></i><i></i><i class="on"></i></div><span>10/10</span></div>
+</section></div></div>
+
+</div>
+<script>document.querySelectorAll('.slide').forEach((sl,i)=>{const d=sl.querySelector('.dots'); if(d) d.innerHTML=[...Array(10)].map((_,k)=>'<i'+(k===i?' class="on"':'')+'></i>').join('');});
+if(/[?&]export=1/.test(location.search)) document.body.classList.add('export');</script>
+</body>
+</html>
