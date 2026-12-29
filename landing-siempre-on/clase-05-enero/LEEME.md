@@ -32,6 +32,22 @@
 - **Redirección del form de la etapa C:** el form "FORM etapa c" (`w6wTjXjcIScDip8GuVBr`) tiene que redirigir a la misma thank you. Si no, la C no ve el link de low ticket. Para no depender del navegador, se puede poner la URL de la thank you con `?etapa=C` al final.
 - **Split test:** dejar el split test A/B al 50/50.
 
+**Thank you separadas (las que van en GHL):**
+
+| Página | Grupo de WhatsApp | Bloque para GHL | Qué form redirige acá |
+|---|---|---|---|
+| `thankyou-ab.html` | https://go.wha.link/clase-05-01-ht | `entregas-ghl/thx-05ene-AB-bloque-ghl.html` | Form principal (`kLh5onxCgHdGDA10c8NU`), etapas A y B |
+| `thankyou-c.html` | https://go.wha.link/clase-05-01-lt | `entregas-ghl/thx-05ene-C-bloque-ghl.html` | "FORM etapa c" (`w6wTjXjcIScDip8GuVBr`) |
+
+Cada una lleva un solo grupo fijo, sin depender de la etapa que guarde el navegador. Se generan con `build-thx-ab-c.py`.
+
+**En GHL:**
+1. Crear dos páginas de thank you y pegar en cada una su bloque.
+2. En el form principal, poner como redirección la thank you de A/B.
+3. En "FORM etapa c", poner como redirección la thank you de C.
+
+La thank you única (`thx-05ene-bloque-ghl.html`), que cambia de grupo según la etapa, queda como respaldo.
+
 **Calendario:** `calendario-clase-05-ene.md` (link de Google Calendar) y `calendario-clase-05-ene.ics`.
 
 **Pendiente:** cargar el link de Zoom de esta clase en zoom-nfm.netlify.app.
