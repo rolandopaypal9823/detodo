@@ -50,4 +50,4 @@ La thank you única (`thx-05ene-bloque-ghl.html`), que cambia de grupo según la
 
 **Calendario:** `calendario-clase-05-ene.md` (link de Google Calendar) y `calendario-clase-05-ene.ics`.
 
-**Pendiente:** cargar el link de Zoom de esta clase en zoom-nfm.netlify.app.
+**Pendiente:** cargar el link de Zoom de esta clase en zoom-nfm.netlify.app (A y B) y en zoom-nfm-lt.netlify.app (C).
