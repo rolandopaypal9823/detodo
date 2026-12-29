@@ -1,6 +1,6 @@
 # Carrusel «Quién es Nico»: concepto y guion
 
-**Para qué es:** recibir a la gente que llega desde los podcasts grabados en España. Entran al perfil sin conocerte, y este carrusel les cuenta en 10 slides quién sos, por qué hablás de esto y por qué te conviene seguirte.
+**Para qué es:** recibir a la gente que llega desde los podcasts grabados en España. Entran al perfil sin conocerte, y este carrusel les cuenta en 11 slides quién sos, por qué hablás de esto y por qué te conviene seguirte.
 
 **Idea central:** desde afuera te iba bien, y por dentro lo estabas pagando con tu salud. Ese es el sobreprecio de ser productivo. El carrusel arranca en el dolor, retrocede para contar cómo llegaste ahí, muestra el giro y termina en quién sos hoy y para qué compartís todo esto.
 
