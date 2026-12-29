@@ -1,0 +1,194 @@
+<title>Listos para el podcast</title>
+<meta name="claude:search" content="Checklist de lo que tiene que quedar listo en YouTube e Instagram antes del 31/12, cuando sale el podcast de Adrià. Agrupa las tareas por canal, con responsable y estado, la lista de 10 casos de éxito con links y la descripción del canal de YouTube lista para copiar. Parece una hoja de ruta o lista de pendientes de lanzamiento.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0b1a29);--soft:light-dark(#f4f6fa,#11263a);--line:light-dark(#e2e8f0,#1f3a54);
+--ink:light-dark(#0c3452,#eef3f8);--body:light-dark(#2a3f54,#c9d6e3);--mute:light-dark(#5a6b7e,#8fa4b8);
+--or:#ff6602;--orsoft:light-dark(#fff1e7,#3a2414);--ok:light-dark(#0f7a4a,#5fd39a);--oksoft:light-dark(#e6f6ee,#123526);
+--hero:#0c3452;--heroInk:#ffffff}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--body);font:16px/1.55 'DM Sans',system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:'Space Grotesk',system-ui,sans-serif;color:var(--ink);line-height:1.08;margin:0}
+a{color:inherit}
+.band{padding-block:clamp(28px,4vw,56px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1100px;margin:0 auto}
+.hero{background:var(--hero);color:#d6e2ee;margin-top:calc(-1*env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + 3rem)}
+.hero h1{color:var(--heroInk);font-size:clamp(32px,5vw,50px);max-width:16ch}
+.hero p{max-width:62ch;margin:14px 0 0;font-size:17px}
+.road{margin-top:34px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;position:relative}
+.road::before{content:"";position:absolute;left:8px;right:8px;top:9px;height:4px;background:rgba(255,255,255,.18);border-radius:4px}
+.stop{position:relative;padding-top:30px;padding-right:12px}
+.stop::before{content:"";position:absolute;top:0;left:0;width:22px;height:22px;border-radius:50%;background:#0c3452;border:4px solid rgba(255,255,255,.45)}
+.stop.now::before{border-color:#fff}
+.stop.key::before{background:var(--or);border-color:var(--or)}
+.stop b{display:block;color:#fff;font-family:'Space Grotesk',sans-serif;font-size:20px}
+.stop span{font-size:14px;color:#b9cadb}
+.counts{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
+.counts div{background:rgba(255,255,255,.08);border-radius:12px;padding:10px 16px;font-size:14px}
+.counts strong{color:#fff;font-size:22px;font-family:'Space Grotesk',sans-serif;margin-right:6px}
+.nav{display:flex;gap:8px;overflow-x:auto;padding-block:14px;border-bottom:1px solid var(--line);position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);z-index:5}
+.nav a{flex:none;text-decoration:none;font-weight:600;font-size:14px;color:var(--ink);padding:9px 14px;border-radius:999px;background:var(--soft)}
+.nav a:focus-visible,button:focus-visible{outline:3px solid var(--or);outline-offset:2px}
+html{scroll-padding-top:72px}
+section h2{font-size:clamp(26px,3.4vw,36px);margin-bottom:6px}
+section .lead{color:var(--mute);margin:0 0 22px}
+.list{display:grid;gap:12px}
+.item{display:grid;grid-template-columns:44px minmax(0,1fr);gap:14px;background:var(--soft);border-radius:16px;padding:18px 18px 18px 14px}
+.num{width:44px;height:44px;border-radius:12px;background:var(--bg);color:var(--ink);font:700 18px 'Space Grotesk',sans-serif;display:grid;place-items:center;border:1px solid var(--line)}
+.item h3{font-size:19px}
+.meta{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 0}
+.tag{font-size:13px;font-weight:600;padding:3px 10px;border-radius:999px;background:var(--bg);border:1px solid var(--line);color:var(--ink)}
+.st-ok{background:var(--oksoft);color:var(--ok);border-color:transparent}
+.st-wip{background:var(--orsoft);color:var(--or);border-color:transparent}
+.st-todo{background:var(--bg)}
+.item p{margin:8px 0 0}
+.item ul{margin:8px 0 0;padding-left:20px}
+.note{margin-top:10px;font-size:14px;color:var(--mute);border-left:3px solid var(--or);padding-left:10px}
+.cases{counter-reset:c;list-style:none;padding:0;margin:14px 0 0;display:grid;gap:8px}
+.cases li{counter-increment:c;display:grid;grid-template-columns:30px minmax(0,1fr);gap:10px;align-items:start;background:var(--bg);border-radius:12px;padding:10px 12px;border:1px solid var(--line)}
+.cases li::before{content:counter(c);font:700 15px 'Space Grotesk',sans-serif;color:var(--or);text-align:center;padding-top:1px}
+.cases li.top::before{color:#fff;background:var(--or);border-radius:8px;height:26px;line-height:26px}
+.cases a{font-weight:600;color:var(--ink);text-decoration:none}
+.cases a:hover{text-decoration:underline}
+.cases small{display:block;color:var(--mute);font-size:13px;overflow-wrap:anywhere}
+.desc{background:var(--soft);border-radius:18px;padding:22px;border:1px solid var(--line)}
+.desc pre{white-space:pre-wrap;font:16px/1.6 'DM Sans',sans-serif;color:var(--body);margin:0}
+.copy{margin-top:16px;display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+button{font:600 15px 'DM Sans',sans-serif;min-height:44px;padding:0 20px;border-radius:999px;border:0;background:var(--or);color:#fff;cursor:pointer}
+.copy span{font-size:14px;color:var(--mute)}
+.warn{margin-top:16px;background:var(--orsoft);border-radius:14px;padding:14px 16px;font-size:15px;color:var(--ink)}
+.warn ul{margin:6px 0 0;padding-left:20px}
+footer{color:var(--mute);font-size:14px}
+@media(max-width:600px){.road{grid-template-columns:1fr;gap:18px}.road::before{left:9px;right:auto;top:8px;bottom:8px;width:4px;height:auto}.stop{padding:0 0 0 36px}.item{grid-template-columns:1fr}.num{width:38px;height:38px}}
+</style>
+
+<header class="band hero">
+  <div class="wrap">
+    <h1>Todo listo para el podcast de Adrià</h1>
+    <p>Lo que tiene que quedar hecho en YouTube e Instagram antes del 31/12. Es el primer pico de tráfico desde España; después vienen los otros episodios de enero y Tengo un plan.</p>
+    <div class="road">
+      <div class="stop now"><b>Hoy y mañana</b><span>29 y 30/12 · se hace todo</span></div>
+      <div class="stop key"><b>31/12</b><span>Sale el podcast de Adrià</span></div>
+      <div class="stop"><b>10/1</b><span>Tengo un plan · pendientes de enero</span></div>
+    </div>
+    <div class="counts" id="counts"></div>
+  </div>
+</header>
+
+<nav class="nav band" style="padding-block:12px">
+  <a href="#yt">YouTube</a><a href="#casos">Casos de éxito</a><a href="#descripcion">Descripción YT</a><a href="#ig-nico">IG Nico</a><a href="#ig-idp">IG IDP</a><a href="#ig-libros">IG Hackea Libros</a><a href="#enero">Enero</a>
+</nav>
+
+<main>
+<section class="band" id="yt"><div class="wrap">
+  <h2>YouTube</h2>
+  <p class="lead">Quien busque a Nico después del podcast va primero al canal.</p>
+  <div class="list" data-group="yt"></div>
+</div></section>
+
+<section class="band" id="casos" style="background:var(--soft)"><div class="wrap">
+  <h2>Los 10 casos de éxito</h2>
+  <p class="lead">Hoy la playlist del Instituto en el canal de Nico muestra 12. Proponemos estos 10, del más parecido al perfil Platinum a los que suman confianza para quien recién conoce a Nico. Los 3 primeros son los más fuertes.</p>
+  <ol class="cases" id="cases"></ol>
+</div></section>
+
+<section class="band" id="descripcion"><div class="wrap">
+  <h2>Descripción del canal</h2>
+  <p class="lead">Lista para copiar y pegar en la sección «Acerca de» del canal.</p>
+  <div class="desc">
+<pre id="desctxt">Acá vas a encontrar contenido para rendir más y seguir creciendo sin pagarlo con tu salud, aplicando herramientas de neurociencia a tu día a día.
+
+Soy Nico Fernández Miranda, máster en neurociencia y autor bestseller de «Hackea tu cerebro». A los 28 me iba bien, pero lo estaba pagando con migrañas, ansiedad y 15 kilos de más. Hoy lidero un equipo de más de 40 personas y fundé el Instituto de Productividad, donde ya acompañamos a más de 400 profesionales a lograr sus objetivos sin pagar el sobreprecio de ser productivos.
+
+En este canal hablo de sueño, foco, hábitos, energía y de cómo liderar sin que todo pase por vos.
+
+▶ Conocé el Instituto de Productividad: mba.nicolasfernandezmiranda.com/idp-
+▶ Mi próxima clase gratis: (link de la clase del 5/1)
+▶ Mi nuevo libro, «Hackea tu vida»: (link del libro)
+▶ Instagram: @nicofernandezmiranda</pre>
+    <div class="copy"><button type="button" id="copybtn">Copiar descripción</button><span id="copymsg"></span></div>
+  </div>
+  <div class="warn"><strong>Antes de cargarla:</strong>
+    <ul>
+      <li>Confirmar la URL completa del Instituto: termina en «/idp-» y en la captura de la bio aparece cortada.</li>
+      <li>Completar los links de la clase del 5/1 y del libro.</li>
+    </ul>
+  </div>
+</div></section>
+
+<section class="band" id="ig-nico" style="background:var(--soft)"><div class="wrap">
+  <h2>Instagram de Nico</h2>
+  <p class="lead">El perfil personal, donde llega la mayor parte de la gente del podcast.</p>
+  <div class="list" data-group="nico"></div>
+</div></section>
+
+<section class="band" id="ig-idp"><div class="wrap">
+  <h2>Instagram del Instituto</h2>
+  <p class="lead">El perfil del Instituto de Productividad.</p>
+  <div class="list" data-group="idp"></div>
+</div></section>
+
+<section class="band" id="ig-libros" style="background:var(--soft)"><div class="wrap">
+  <h2>Instagram de Hackea Libros</h2>
+  <p class="lead">Subtareas asignadas a Esteban.</p>
+  <div class="list" data-group="libros"></div>
+</div></section>
+
+<section class="band" id="enero"><div class="wrap">
+  <h2>Para enero, antes de Tengo un plan (10/1)</h2>
+  <p class="lead">No bloquea el 31/12, pero tiene que estar antes del episodio más grande.</p>
+  <div class="list" data-group="enero"></div>
+</div></section>
+</main>
+
+<footer class="band"><div class="wrap">Instituto de Productividad · checklist de lanzamiento del 29/12 al 31/12.</div></footer>
+
+<script>
+{
+const T=[
+ {g:'yt',n:1,t:'Banner nuevo, fijo por ahora',who:'Mari',st:'todo',p:'El banner en video queda para los episodios de enero.'},
+ {g:'yt',n:2,t:'Primer video del canal: la VSL que mejor funciona',who:'Rolan confirma · Nico y Mari cargan',st:'todo',p:'Propuesta: <a href="https://www.youtube.com/watch?v=6qJRy8UBJZ8">youtube.com/watch?v=6qJRy8UBJZ8</a>',ul:['Cambiar el título para que diga 2027.','En la descripción, reemplazar el link de Calendly por mba.nicolasfernandezmiranda.com/idp-']},
+ {g:'yt',n:3,t:'Playlist de casos de éxito con los 10 elegidos',who:'Rolan pasa el orden · Nico y Mari cargan',st:'todo',p:'La lista completa con links está <a href="#casos">más abajo</a>.'},
+ {g:'yt',n:4,t:'Descripción y links con un camino claro al Instituto',who:'Rolan escribe · Nico y Mari cargan',st:'wip',p:'El texto ya está escrito: <a href="#descripcion">ver descripción</a>.'},
+ {g:'nico',n:5,t:'Link de la bio: sacar el booking, dejar el libro y la clase gratis del 5/1',who:'Rolan',st:'todo',p:'Se saca «Sitio Web Oficial del Instituto» y queda «Mi próxima clase gratis» junto al libro. Cuando se active el taller de Tengo un plan, va el taller en lugar de la clase.',note:'Captura del link a cambiar: <a href="https://drive.google.com/file/d/1U6Nmg1qnGAyxOENLALxnC4BR5B6wUo_N/view">ver en Drive</a>'},
+ {g:'nico',n:6,t:'Reel o carrusel fijado de «quién soy y a qué me dedico»',who:'Rolan escribe · Mari arma · Nico aprueba',st:'wip',p:'En proceso con Nico y Mari.'},
+ {g:'idp',n:7,t:'Link de la bio: queda el booking funnel',who:'—',st:'ok',p:'Está bien como está.'},
+ {g:'idp',n:8,t:'Fijado de «quién soy» adaptado al Instituto',who:'Sin responsable',st:'todo',p:'Que cuente qué problemas te ayuda a resolver el Instituto y con qué.'},
+ {g:'idp',n:9,t:'Bienvenida automática',who:'Claudio revisa',st:'todo',p:'Las cuentas del IDP y de Hackea tu cerebro todavía no están habilitadas para bienvenidas automáticas. Claudio revisa si Ninjo tiene una función de bienvenida.',note:'Ojo: la bienvenida se puede tomar como spam, y en Europa nos parece que ya no se pueden usar por ese motivo.'},
+ {g:'libros',n:10,t:'Link de la bio directo a comprar el libro',who:'Esteban',st:'todo',p:'Sin pasos intermedios.'},
+ {g:'libros',n:11,t:'Fijado que cuente de qué va el libro y cómo conseguirlo',who:'Esteban',st:'todo',p:'Idea: subir como reel la mini VSL donde Nico y Pieri cuentan qué hay dentro, y editar solo el final para que diga que está generado con voz IA y cierre con «Si querés conseguirlo, andá al link de la bio».'},
+ {g:'enero',n:12,t:'Banner en video',who:'Mari',st:'todo'},
+ {g:'enero',n:13,t:'Ninjo preparado para el volumen de mensajes',who:'Claudio',st:'todo'},
+ {g:'enero',n:14,t:'Sumar el horario europeo',who:'Sin responsable',st:'todo'}
+];
+const ST={ok:['Listo','st-ok'],wip:['En proceso','st-wip'],todo:['Pendiente','st-todo']};
+document.querySelectorAll('[data-group]').forEach(box=>{
+  box.innerHTML=T.filter(x=>x.g===box.dataset.group).map(x=>`<article class="item"><div class="num">${x.n}</div><div><h3>${x.t}</h3><div class="meta"><span class="tag ${ST[x.st][1]}">${ST[x.st][0]}</span><span class="tag">${x.who}</span></div>${x.p?`<p>${x.p}</p>`:''}${x.ul?`<ul>${x.ul.map(l=>`<li>${l}</li>`).join('')}</ul>`:''}${x.note?`<p class="note">${x.note}</p>`:''}</div></article>`).join('');
+});
+const pre=T.filter(x=>x.g!=='enero');
+const c={ok:0,wip:0,todo:0};pre.forEach(x=>c[x.st]++);
+document.getElementById('counts').innerHTML=`<div><strong>${pre.length}</strong>tareas para el 31/12</div><div><strong>${c.ok}</strong>listas</div><div><strong>${c.wip}</strong>en proceso</div><div><strong>${c.todo}</strong>pendientes</div>`;
+const C=[
+ ['Cristian, bioquímico con laboratorio propio','7x_hvNVvc88'],
+ ['Germán, farmacéutico, dueño de farmacia con 6 empleados','jQ8AmqqiN_g'],
+ ['Javier, arquitecto, dueño de estudio','LkNsmSloAwU'],
+ ['«Por qué eligió a Nico entre tantos cursos: no es humo»','vNJ6HtgxE9c'],
+ ['«Aprendió a decir que no sin culpa»','yVcAw4GDb1g'],
+ ['«Era CEO y no se sentía capaz de hablarle a un cliente»','uGr-f5oKA8Q'],
+ ['«Trabajaba hasta las 2 AM y se perdía los partidos de sus hijos»','pEa4UumWTOQ'],
+ ['«Logró un montón de cosas a costa de insomnio y ansiedad»','DnAzSXd3mpU'],
+ ['«Se acuesta a las 9 y se levanta a las 4: cómo cambió un médico su día»','jX_hTCWiVcU'],
+ ['«Le dedicaba el 100% de su vida al trabajo»','KWSlW7r1sW0']
+];
+document.getElementById('cases').innerHTML=C.map((x,i)=>`<li class="${i<3?'top':''}"><div><a href="https://www.youtube.com/watch?v=${x[1]}">${x[0]}</a><small>youtube.com/watch?v=${x[1]}</small></div></li>`).join('');
+const btn=document.getElementById('copybtn'),msg=document.getElementById('copymsg');
+btn.addEventListener('click',async()=>{
+  try{await navigator.clipboard.writeText(document.getElementById('desctxt').textContent);msg.textContent='Copiada.';}
+  catch(e){const r=document.createRange();r.selectNodeContents(document.getElementById('desctxt'));const s=getSelection();s.removeAllRanges();s.addRange(r);msg.textContent='Quedó seleccionada: copiala con Ctrl+C o Cmd+C.';}
+});
+}
+</script>
