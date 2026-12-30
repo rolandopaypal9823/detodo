@@ -1,16 +1,29 @@
 # Agendar la clase del martes 5 de enero
 
-**Link de Google Calendar para A y B (high ticket)**, para el botón "Agregar a mi calendario", el grupo de WhatsApp o los mails:
+Todos los links están codificados completos (sin barras ni dos puntos sueltos en los parámetros), para que los acepten los campos de URL de GHL, FunnelChat y similares.
 
-https://calendar.google.com/calendar/render?action=TEMPLATE&text=Primera%20clase%20del%20a%C3%B1o%20con%20Nico%20Fern%C3%A1ndez%20Miranda%20%C2%B7%20Clase%20gratis%20en%20vivo&dates=20270105T220000Z%2F20270105T233000Z&details=Entr%C3%A1%20a%20la%20clase%20ac%C3%A1%3A%20https%3A//zoom-nfm.netlify.app/%0A%0AMartes%205%20de%20enero%20%C2%B7%2019%3A00%20hs%20%28Argentina%29%20%C2%B7%20en%20vivo%20por%20Zoom.%0AEntr%C3%A1%20cinco%20minutos%20antes.%20Anotador%20a%20mano.%20Celular%20en%20otra%20habitaci%C3%B3n.%0A%0AGrupo%20de%20WhatsApp%20%28avisos%20y%20acceso%29%3A%20https%3A//go.wha.link/clase-05-01-ht&location=https%3A%2F%2Fzoom-nfm.netlify.app%2F&ctz=America%2FArgentina%2FBuenos_Aires
+## A y B (high ticket)
 
-**Link de Google Calendar para C (low ticket):**
+Completo (con link de acceso y grupo de WhatsApp en la descripción):
 
-https://calendar.google.com/calendar/render?action=TEMPLATE&text=Primera%20clase%20del%20a%C3%B1o%20con%20Nico%20Fern%C3%A1ndez%20Miranda%20%C2%B7%20Clase%20gratis%20en%20vivo&dates=20270105T220000Z%2F20270105T233000Z&details=Entr%C3%A1%20a%20la%20clase%20ac%C3%A1%3A%20https%3A//zoom-nfm-lt.netlify.app/%0A%0AMartes%205%20de%20enero%20%C2%B7%2019%3A00%20hs%20%28Argentina%29%20%C2%B7%20en%20vivo%20por%20Zoom.%0AEntr%C3%A1%20cinco%20minutos%20antes.%20Anotador%20a%20mano.%20Celular%20en%20otra%20habitaci%C3%B3n.%0A%0AGrupo%20de%20WhatsApp%20%28avisos%20y%20acceso%29%3A%20https%3A//go.wha.link/clase-05-01-lt&location=https%3A%2F%2Fzoom-nfm-lt.netlify.app%2F&ctz=America%2FArgentina%2FBuenos_Aires
+https://calendar.google.com/calendar/render?action=TEMPLATE&text=Primera%20clase%20del%20a%C3%B1o%20con%20Nico%20Fern%C3%A1ndez%20Miranda&dates=20270105T220000Z/20270105T233000Z&details=Entr%C3%A1%20a%20la%20clase%20ac%C3%A1%3A%20https%3A%2F%2Fzoom-nfm.netlify.app%2F%0A%0AMartes%205%20de%20enero%2C%2019%3A00%20hs%20%28Argentina%29%2C%20en%20vivo%20por%20Zoom.%0A%0AGrupo%20de%20WhatsApp%3A%20https%3A%2F%2Fgo.wha.link%2Fclase-05-01-ht&location=https%3A%2F%2Fzoom-nfm.netlify.app%2F
 
-**Archivo .ics** (iPhone / Apple Calendar / Outlook): `calendario-clase-05-ene.ics` en esta carpeta (lleva el grupo de A y B).
+Corto (solo título, fecha y link de acceso), por si el campo no acepta links largos:
 
-El evento es el martes 5 de enero de 19:00 a 20:30 (Argentina), 90 minutos. Cada persona lo ve en su propia hora local (en España, de 23:00 a 00:30).
-El título es neutro ("Primera clase del año con Nico Fernández Miranda · Clase gratis en vivo") para que sirva a las dos versiones de la landing del test A/B.
-Lleva el link de entrada en la descripción y en la ubicación: A y B entran por https://zoom-nfm.netlify.app/ y C por https://zoom-nfm-lt.netlify.app/.
-El .ics tiene dos alarmas: un día antes y 30 minutos antes.
+https://calendar.google.com/calendar/render?action=TEMPLATE&text=Primera%20clase%20del%20a%C3%B1o%20con%20Nico%20Fern%C3%A1ndez%20Miranda&dates=20270105T220000Z/20270105T233000Z&location=https%3A%2F%2Fzoom-nfm.netlify.app%2F
+
+## C (low ticket)
+
+Completo:
+
+https://calendar.google.com/calendar/render?action=TEMPLATE&text=Primera%20clase%20del%20a%C3%B1o%20con%20Nico%20Fern%C3%A1ndez%20Miranda&dates=20270105T220000Z/20270105T233000Z&details=Entr%C3%A1%20a%20la%20clase%20ac%C3%A1%3A%20https%3A%2F%2Fzoom-nfm-lt.netlify.app%2F%0A%0AMartes%205%20de%20enero%2C%2019%3A00%20hs%20%28Argentina%29%2C%20en%20vivo%20por%20Zoom.%0A%0AGrupo%20de%20WhatsApp%3A%20https%3A%2F%2Fgo.wha.link%2Fclase-05-01-lt&location=https%3A%2F%2Fzoom-nfm-lt.netlify.app%2F
+
+Corto:
+
+https://calendar.google.com/calendar/render?action=TEMPLATE&text=Primera%20clase%20del%20a%C3%B1o%20con%20Nico%20Fern%C3%A1ndez%20Miranda&dates=20270105T220000Z/20270105T233000Z&location=https%3A%2F%2Fzoom-nfm-lt.netlify.app%2F
+
+## Datos
+
+- Martes 5 de enero de 19:00 a 20:30 (Argentina), 90 minutos. Cada persona lo ve en su hora local (en España, de 23:00 a 00:30).
+- Acceso: A y B por https://zoom-nfm.netlify.app/ y C por https://zoom-nfm-lt.netlify.app/.
+- Archivo .ics (iPhone / Apple Calendar / Outlook): `calendario-clase-05-ene.ics` en esta carpeta (lleva el grupo de A y B).
