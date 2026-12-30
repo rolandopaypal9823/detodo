@@ -1,26 +1,14 @@
 # Agendar la clase del martes 5 de enero
 
-Todos los links están codificados completos (sin barras ni dos puntos sueltos en los parámetros), para que los acepten los campos de URL de GHL, FunnelChat y similares.
+Mismo formato exacto que el link de la clase del 22/12, que funciona en GHL (todo codificado, fechas con %2F y zona horaria al final).
 
 ## A y B (high ticket)
 
-Completo (con link de acceso y grupo de WhatsApp en la descripción):
-
-https://calendar.google.com/calendar/render?action=TEMPLATE&text=Primera%20clase%20del%20a%C3%B1o%20con%20Nico%20Fern%C3%A1ndez%20Miranda&dates=20270105T220000Z/20270105T233000Z&details=Entr%C3%A1%20a%20la%20clase%20ac%C3%A1%3A%20https%3A%2F%2Fzoom-nfm.netlify.app%2F%0A%0AMartes%205%20de%20enero%2C%2019%3A00%20hs%20%28Argentina%29%2C%20en%20vivo%20por%20Zoom.%0A%0AGrupo%20de%20WhatsApp%3A%20https%3A%2F%2Fgo.wha.link%2Fclase-05-01-ht&location=https%3A%2F%2Fzoom-nfm.netlify.app%2F
-
-Corto (solo título, fecha y link de acceso), por si el campo no acepta links largos:
-
-https://calendar.google.com/calendar/render?action=TEMPLATE&text=Primera%20clase%20del%20a%C3%B1o%20con%20Nico%20Fern%C3%A1ndez%20Miranda&dates=20270105T220000Z/20270105T233000Z&location=https%3A%2F%2Fzoom-nfm.netlify.app%2F
+https://calendar.google.com/calendar/render?action=TEMPLATE&text=Primera%20clase%20del%20a%C3%B1o%20con%20Nico%20Fern%C3%A1ndez%20Miranda&dates=20270105T220000Z%2F20270105T233000Z&details=Entr%C3%A1%20a%20la%20clase%20ac%C3%A1%3A%20https%3A%2F%2Fzoom-nfm.netlify.app%2F%0A%0AMartes%205%20de%20enero%20%C2%B7%2019%3A00%20hs%20%28Argentina%29%20%C2%B7%20en%20vivo%20por%20Zoom.%0AEntr%C3%A1%20cinco%20minutos%20antes.%20Anotador%20a%20mano.%20Celular%20en%20otra%20habitaci%C3%B3n.%0A%0AGrupo%20de%20WhatsApp%20%28avisos%20y%20acceso%29%3A%20https%3A%2F%2Fgo.wha.link%2Fclase-05-01-ht&location=https%3A%2F%2Fzoom-nfm.netlify.app%2F&ctz=America%2FArgentina%2FBuenos_Aires
 
 ## C (low ticket)
 
-Completo:
-
-https://calendar.google.com/calendar/render?action=TEMPLATE&text=Primera%20clase%20del%20a%C3%B1o%20con%20Nico%20Fern%C3%A1ndez%20Miranda&dates=20270105T220000Z/20270105T233000Z&details=Entr%C3%A1%20a%20la%20clase%20ac%C3%A1%3A%20https%3A%2F%2Fzoom-nfm-lt.netlify.app%2F%0A%0AMartes%205%20de%20enero%2C%2019%3A00%20hs%20%28Argentina%29%2C%20en%20vivo%20por%20Zoom.%0A%0AGrupo%20de%20WhatsApp%3A%20https%3A%2F%2Fgo.wha.link%2Fclase-05-01-lt&location=https%3A%2F%2Fzoom-nfm-lt.netlify.app%2F
-
-Corto:
-
-https://calendar.google.com/calendar/render?action=TEMPLATE&text=Primera%20clase%20del%20a%C3%B1o%20con%20Nico%20Fern%C3%A1ndez%20Miranda&dates=20270105T220000Z/20270105T233000Z&location=https%3A%2F%2Fzoom-nfm-lt.netlify.app%2F
+https://calendar.google.com/calendar/render?action=TEMPLATE&text=Primera%20clase%20del%20a%C3%B1o%20con%20Nico%20Fern%C3%A1ndez%20Miranda&dates=20270105T220000Z%2F20270105T233000Z&details=Entr%C3%A1%20a%20la%20clase%20ac%C3%A1%3A%20https%3A%2F%2Fzoom-nfm-lt.netlify.app%2F%0A%0AMartes%205%20de%20enero%20%C2%B7%2019%3A00%20hs%20%28Argentina%29%20%C2%B7%20en%20vivo%20por%20Zoom.%0AEntr%C3%A1%20cinco%20minutos%20antes.%20Anotador%20a%20mano.%20Celular%20en%20otra%20habitaci%C3%B3n.%0A%0AGrupo%20de%20WhatsApp%20%28avisos%20y%20acceso%29%3A%20https%3A%2F%2Fgo.wha.link%2Fclase-05-01-lt&location=https%3A%2F%2Fzoom-nfm-lt.netlify.app%2F&ctz=America%2FArgentina%2FBuenos_Aires
 
 ## Datos
 
